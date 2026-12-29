@@ -1,0 +1,372 @@
+[
+  {
+    "id": "contract-001",
+    "module": "Contract law",
+    "topic": "Offer and acceptance",
+    "scenario": "A second-hand shop displays a camera in its window with a ticket reading \"£40\". Noor walks in, puts £40 on the counter and says, \"I'll take the camera in the window.\" The owner has just decided to keep the camera for a friend and refuses to sell it.",
+    "question": "Which of the following best describes the legal position?",
+    "options": {
+      "A": {
+        "text": "There is a contract, because the ticketed display was an offer which Noor accepted.",
+        "explanation": "Wrong. A priced item in a shop window is normally an invitation to treat, not an offer, so there was nothing for Noor to accept."
+      },
+      "B": {
+        "text": "There is no contract, because Noor made an offer which the owner did not accept.",
+        "explanation": "Right. The display invited customers to make offers. Noor made one, and the owner was free to refuse it."
+      },
+      "C": {
+        "text": "There is no contract, because a sale of goods must be agreed in writing.",
+        "explanation": "Wrong. The result is right but the reason is not. An ordinary sale of goods can be agreed orally."
+      },
+      "D": {
+        "text": "There is a contract, because Noor performed the act requested by putting down the money.",
+        "explanation": "Wrong. This treats the ticket as a unilateral offer. An ordinary price ticket does not promise to sell to anyone who puts down the money."
+      },
+      "E": {
+        "text": "There is no contract, because a shop can cancel any sale until the goods leave the premises.",
+        "explanation": "Wrong. There is no such rule. Once a contract is formed, a shop cannot cancel it just because the goods are still there."
+      }
+    },
+    "correctOption": "B",
+    "closestWrongOption": "A",
+    "decidingFactor": "The word \"displays\". A priced window display is normally an invitation to treat, so the customer makes the offer.",
+    "rule": "Displaying priced goods in a shop window is normally an invitation to treat. The customer makes the offer, which the shop may accept or refuse.",
+    "source": "Fisher v Bell [1961] 1 QB 394",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "contract-002",
+    "module": "Contract law",
+    "topic": "Offer and acceptance",
+    "scenario": "On Monday, Priya emails Tom offering to sell him her piano for £1,200. On Tuesday, Tom replies, \"Would you be able to deliver it, or would I need to collect?\" Priya does not answer. On Wednesday, Tom emails, \"I accept your offer at £1,200.\" Priya reads the email straight away. She has not withdrawn her offer.",
+    "question": "Is there a contract for the sale of the piano?",
+    "options": {
+      "A": {
+        "text": "No, because Tom's Tuesday email was a counter-offer which ended Priya's offer.",
+        "explanation": "Wrong. A counter-offer would have ended the offer, but Tom proposed no new terms. He only asked a question."
+      },
+      "B": {
+        "text": "No, because Priya's silence on Tuesday withdrew her offer.",
+        "explanation": "Wrong. Withdrawal must be communicated to the person who received the offer. Not answering a question about delivery does not do that."
+      },
+      "C": {
+        "text": "Yes, because a person who makes a counter-offer can still accept the original offer.",
+        "explanation": "Wrong. The result is right but the rule is not. A counter-offer ends the original offer, which cannot then be accepted unless it is renewed."
+      },
+      "D": {
+        "text": "Yes, because Tom's Tuesday email only asked for information, so the offer was still open.",
+        "explanation": "Right. An enquiry which does not reject the offer or propose different terms leaves the offer open. Tom then accepted it."
+      },
+      "E": {
+        "text": "No, because an offer made by email lapses at the end of the next day.",
+        "explanation": "Wrong. There is no such rule. If no time limit is set, an offer lapses after a reasonable time, which depends on the circumstances."
+      }
+    },
+    "correctOption": "D",
+    "closestWrongOption": "A",
+    "decidingFactor": "The words \"Would you be able to\". Tom asked a question and did not propose different terms.",
+    "rule": "A counter-offer ends the original offer. A request for information does not, so the offer can still be accepted.",
+    "source": "Stevenson, Jacques & Co v McLean (1880) 5 QBD 346; compare Hyde v Wrench (1840) 3 Beav 334",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "contract-003",
+    "module": "Contract law",
+    "topic": "Offer and acceptance",
+    "scenario": "On 1 March, a supplier posts a letter to a buyer offering to sell 50 desks and inviting a reply by post. On 3 March, the supplier posts a second letter withdrawing the offer. On 4 March, the buyer receives the offer and at once posts a correctly addressed and stamped letter accepting it. The withdrawal reaches the buyer on 6 March. The acceptance reaches the supplier on 7 March.",
+    "question": "Which of the following is the best analysis?",
+    "options": {
+      "A": {
+        "text": "A contract was formed on 4 March, when the buyer posted the acceptance.",
+        "explanation": "Right. The postal rule makes the acceptance effective on posting. The withdrawal had not reached the buyer by then, so the offer was still open."
+      },
+      "B": {
+        "text": "There is no contract, because the withdrawal was posted before the acceptance was posted.",
+        "explanation": "Wrong. The postal rule applies to acceptance, not withdrawal. A withdrawal must actually be communicated, so posting it on 3 March was not enough."
+      },
+      "C": {
+        "text": "A contract was formed on 7 March, when the acceptance reached the supplier.",
+        "explanation": "Wrong. Acceptance must usually be communicated, but the postal rule is an exception. Here the supplier invited a reply by post."
+      },
+      "D": {
+        "text": "There is no contract, because the withdrawal arrived before the acceptance arrived.",
+        "explanation": "Wrong. This compares the two arrival dates. The right comparison is between the arrival of the withdrawal and the posting of the acceptance."
+      },
+      "E": {
+        "text": "A contract was formed on 1 March, when the supplier posted the offer.",
+        "explanation": "Wrong. An offer alone does not create a contract. It must be communicated and accepted."
+      }
+    },
+    "correctOption": "A",
+    "closestWrongOption": "B",
+    "decidingFactor": "The word \"reaches\". The withdrawal counted only when it reached the buyer on 6 March, two days after the acceptance was posted.",
+    "rule": "Where the postal rule applies, acceptance takes effect on posting. Withdrawal of an offer takes effect only when it is communicated.",
+    "source": "Adams v Lindsell (1818) 1 B & Ald 681; Byrne & Co v Leon Van Tienhoven & Co (1880) 5 CPD 344",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "contract-004",
+    "module": "Contract law",
+    "topic": "Consideration",
+    "scenario": "While Owen is on holiday, his neighbour Leila repaints his fence without being asked. When Owen returns he is delighted and says, \"I'll give you £200 for doing that.\" He later refuses to pay.",
+    "question": "Can Leila enforce Owen's promise as a contract?",
+    "options": {
+      "A": {
+        "text": "Yes, because Owen's promise simply fixed the price for work already done.",
+        "explanation": "Wrong. A later promise can sometimes fix the price of earlier work, but only if the work was done at the promisor's request and payment was understood to be due. Owen never asked."
+      },
+      "B": {
+        "text": "Yes, because the painting gave Owen a real benefit.",
+        "explanation": "Wrong. A benefit is not enough by itself. It must be given in return for the promise, and the painting was finished before Owen promised anything."
+      },
+      "C": {
+        "text": "No, because the painting was past consideration and was not done at Owen's request.",
+        "explanation": "Right. The work was complete before the promise was made. The exception for work done on request does not apply."
+      },
+      "D": {
+        "text": "No, because £200 may be more than the painting was worth.",
+        "explanation": "Wrong. Courts do not normally ask whether consideration is a fair price. The problem is when it was given, not how much it was worth."
+      },
+      "E": {
+        "text": "No, because a promise to pay for work must be in writing.",
+        "explanation": "Wrong. The result is right but the reason is not. A contract to pay for work can generally be made orally."
+      }
+    },
+    "correctOption": "C",
+    "closestWrongOption": "A",
+    "decidingFactor": "The words \"without being asked\". With no request from Owen, the exception to the past consideration rule cannot apply.",
+    "rule": "Past consideration is not good consideration. There is an exception where the act was done at the promisor's request, both sides understood it would be paid for, and the promise would have been enforceable if made in advance.",
+    "source": "Re McArdle [1951] Ch 669; Pao On v Lau Yiu Long [1980] AC 614 (PC)",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "contract-005",
+    "module": "Contract law",
+    "topic": "Consideration",
+    "scenario": "Hamid owes Grace £5,000, which is due today. Grace tells him that if he pays £4,000 today she will accept it in full settlement. Hamid pays £4,000 today by the usual method. He does nothing else differently because of what Grace said. A month later, Grace demands the remaining £1,000.",
+    "question": "Can Grace recover the £1,000?",
+    "options": {
+      "A": {
+        "text": "No, because prompt payment gave Grace a practical benefit.",
+        "explanation": "Wrong. A practical benefit can support a promise to pay more for work. The Court of Appeal has refused to extend that idea to a promise to accept less than a debt."
+      },
+      "B": {
+        "text": "No, because a creditor's promise to accept less is binding without consideration.",
+        "explanation": "Wrong. A promise to give up part of a debt generally needs consideration, unless it is made by deed."
+      },
+      "C": {
+        "text": "No, because promissory estoppel applies whenever a creditor promises to accept less.",
+        "explanation": "Wrong. Promissory estoppel is not automatic. Among other things, the debtor must have relied on the promise, and Hamid did nothing else differently."
+      },
+      "D": {
+        "text": "Yes, because a debt can be reduced only with a court's approval.",
+        "explanation": "Wrong. The result is right but the reason is not. Parties can agree to reduce a debt without a court, for example by deed or in return for fresh consideration."
+      },
+      "E": {
+        "text": "Yes, because paying part of a debt when it is due is not consideration for giving up the rest.",
+        "explanation": "Right. Hamid only did part of what he already had to do, so he gave nothing in return for Grace's promise."
+      }
+    },
+    "correctOption": "E",
+    "closestWrongOption": "A",
+    "decidingFactor": "The word \"owes\". This is a promise to accept less than an existing debt, not a promise to pay more for work, so practical benefit does not help Hamid.",
+    "rule": "Paying part of a debt on or after the date it is due is not good consideration for a promise to give up the balance.",
+    "source": "Foakes v Beer (1884) 9 App Cas 605; Re Selectmove Ltd [1995] 1 WLR 474; compare Williams v Roffey Bros & Nicholls (Contractors) Ltd [1991] 1 QB 1",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "contract-006",
+    "module": "Contract law",
+    "topic": "Terms",
+    "scenario": "A printing company hires a machine from a leasing company for two years. The contract says the leasing company will keep the machine \"in good working order\". It does not say what happens if this term is broken. In month three the machine is out of use for four days because the leasing company failed to service it. It is then fully repaired. The printing company wants to end the contract.",
+    "question": "Which of the following best describes the printing company's position?",
+    "options": {
+      "A": {
+        "text": "It can end the contract, because working order is important and so the term must be a condition.",
+        "explanation": "Wrong. An important term is not automatically a condition. This one can be broken in trivial or serious ways, which points to an innominate term."
+      },
+      "B": {
+        "text": "It can end the contract, because any breach of an express term allows this.",
+        "explanation": "Wrong. Being an express term is not enough. The right to end the contract depends on the type of term or how serious the breach is."
+      },
+      "C": {
+        "text": "It has no remedy, because the machine has been fully repaired.",
+        "explanation": "Wrong. The repair limits the loss but does not undo the breach. Damages are still available for loss caused by the four days."
+      },
+      "D": {
+        "text": "It can claim damages only, because the breach did not deprive it of substantially the whole benefit of the contract.",
+        "explanation": "Right. The term is best seen as innominate, so the effect of the breach matters. Four days out of two years is not serious enough to end the contract."
+      },
+      "E": {
+        "text": "It can claim damages only, because a term not labelled a condition must be a warranty.",
+        "explanation": "Wrong. The result is right but the reason is not. A term with no label may still be a condition or an innominate term."
+      }
+    },
+    "correctOption": "D",
+    "closestWrongOption": "A",
+    "decidingFactor": "The words \"four days\" in a two-year contract. For an innominate term, the effect of the breach decides, not the importance of the subject.",
+    "rule": "Breach of an innominate term allows the innocent party to end the contract only if it deprives them of substantially the whole benefit they were meant to receive. Otherwise the remedy is damages.",
+    "source": "Hongkong Fir Shipping Co Ltd v Kawasaki Kisen Kaisha Ltd [1962] 2 QB 26",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "contract-007",
+    "module": "Contract law",
+    "topic": "Terms",
+    "scenario": "Farah, a self-employed photographer, hires a studio for a business shoot. The studio company's signed standard terms say it is \"not liable for any injury or damage, however caused\". Because an employee of the company negligently secured a lighting rig, it falls, breaking Farah's arm and destroying her camera.",
+    "question": "How far can the studio company rely on the clause?",
+    "options": {
+      "A": {
+        "text": "It cannot rely on it for the injury, and can rely on it for the camera only if the clause is reasonable.",
+        "explanation": "Right. The Act bars a business from excluding liability for injury caused by negligence. For other loss, the clause must satisfy the reasonableness test."
+      },
+      "B": {
+        "text": "It can rely on it for both the injury and the camera, but only if the clause is reasonable.",
+        "explanation": "Wrong. This is correct for the camera only. Reasonableness cannot save a clause excluding liability for injury caused by negligence."
+      },
+      "C": {
+        "text": "It cannot rely on it at all, because clauses excluding negligence are always void.",
+        "explanation": "Wrong. This goes too far. For loss other than death or personal injury, the clause can work if it is reasonable."
+      },
+      "D": {
+        "text": "It can rely on it for both the injury and the camera, because Farah signed the terms.",
+        "explanation": "Wrong. Signing usually makes the clause part of the contract, but the clause must still satisfy the Act."
+      },
+      "E": {
+        "text": "It can rely on it for the injury if the clause is reasonable, but cannot rely on it for the camera.",
+        "explanation": "Wrong. This reverses the two rules. The complete bar applies to injury and the reasonableness test applies to the camera."
+      }
+    },
+    "correctOption": "A",
+    "closestWrongOption": "B",
+    "decidingFactor": "The words \"breaking Farah's arm\". The reasonableness test does not apply to personal injury caused by negligence, because that liability cannot be excluded.",
+    "rule": "In a non-consumer contract, a business cannot exclude or restrict liability for death or personal injury caused by negligence. It can do so for other negligently caused loss only if the term is reasonable.",
+    "source": "Unfair Contract Terms Act 1977, ss 1(3), 2(1), 2(2) and 11",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "contract-008",
+    "module": "Contract law",
+    "topic": "Misrepresentation",
+    "scenario": "Marcus is selling his café to Jin. During negotiations he says, \"We take £6,000 a week.\" He honestly believes this but has not looked at the accounts in his office, which show £4,000 a week. Jin relies on the statement, buys the café and suffers loss. The statement is not a term of the contract.",
+    "question": "Is Jin likely to recover damages for misrepresentation?",
+    "options": {
+      "A": {
+        "text": "No, because Marcus honestly believed the statement.",
+        "explanation": "Wrong. Honest belief defeats a claim in fraud, but not this statutory claim. Marcus must also prove he had reasonable grounds for his belief."
+      },
+      "B": {
+        "text": "Yes, unless Marcus proves he had reasonable grounds to believe the statement and did believe it.",
+        "explanation": "Right. The Act puts the burden on Marcus. He is unlikely to meet it, because he had not looked at accounts which were in his own office."
+      },
+      "C": {
+        "text": "Yes, but only if Jin proves that Marcus was dishonest.",
+        "explanation": "Wrong. That is needed for fraud. The statutory claim does not require proof of dishonesty."
+      },
+      "D": {
+        "text": "No, because Jin could have asked to see the accounts.",
+        "explanation": "Wrong. A person who relied on a false statement does not generally lose their claim just because they could have discovered the truth."
+      },
+      "E": {
+        "text": "Yes, even if Marcus proves he had reasonable grounds and believed the statement.",
+        "explanation": "Wrong. Proving both of those things is a defence to this statutory claim."
+      }
+    },
+    "correctOption": "B",
+    "closestWrongOption": "A",
+    "decidingFactor": "The words \"has not looked at the accounts\". Honest belief is not enough without reasonable grounds.",
+    "rule": "A person who makes a misrepresentation that leads another to contract with them is liable in damages for resulting loss, unless they prove they had reasonable grounds to believe, and did believe up to the time of the contract, that the facts were true.",
+    "source": "Misrepresentation Act 1967, s 2(1); on the chance to discover the truth, Redgrave v Hurd (1881) 20 Ch D 1",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "contract-009",
+    "module": "Contract law",
+    "topic": "Remedies",
+    "scenario": "A bakery pays a courier to deliver a metal part by Monday. The courier negligently delivers it on Thursday, in breach of contract. The bakery's only oven could not run without the part, so it lost three days' profit. The bakery had not told the courier this, and the courier had no reason to know it.",
+    "question": "Can the bakery recover its lost profit from the courier?",
+    "options": {
+      "A": {
+        "text": "Yes, because the late delivery caused the loss.",
+        "explanation": "Wrong. Causation is necessary but not enough. The loss must also not be too remote."
+      },
+      "B": {
+        "text": "Yes, because the courier should have asked what the part was for.",
+        "explanation": "Wrong. The courier had no general duty to ask. What matters is what both sides could reasonably have contemplated when they made the contract."
+      },
+      "C": {
+        "text": "No, because lost profit can never be recovered for breach of contract.",
+        "explanation": "Wrong. The result is right but the reason is not. Lost profit can be recovered if it was caused by the breach and is not too remote."
+      },
+      "D": {
+        "text": "No, because the breach was not serious enough to end the contract.",
+        "explanation": "Wrong. Damages are available for any breach that causes recoverable loss. Seriousness affects the right to end the contract."
+      },
+      "E": {
+        "text": "No, because the loss did not arise naturally from the breach and the courier did not know the special facts.",
+        "explanation": "Right. Late delivery of a part would not ordinarily close a bakery, and the courier did not know about the only oven. The loss is too remote."
+      }
+    },
+    "correctOption": "E",
+    "closestWrongOption": "A",
+    "decidingFactor": "The words \"had not told the courier\". The loss came from special facts the courier did not know, so causing it was not enough.",
+    "rule": "Loss is recoverable if it arises naturally from the breach, or if both sides may reasonably be supposed to have contemplated it, when they made the contract, as the probable result of the breach.",
+    "source": "Hadley v Baxendale (1854) 9 Exch 341",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "contract-010",
+    "module": "Contract law",
+    "topic": "Remedies",
+    "scenario": "Ella, an event planner, hires 200 chairs for a conference. Two weeks before the event the hire company cancels, in breach of contract, and Ella accepts that the contract is over. That day another firm offers her identical chairs for £200 more than the original price. She ignores the offer for no good reason. The day before the event she hires identical chairs elsewhere for £900 more than the original price.",
+    "question": "How much of the extra cost is Ella likely to recover from the hire company?",
+    "options": {
+      "A": {
+        "text": "£900, because that is the extra amount she actually paid.",
+        "explanation": "Wrong. Damages start from actual loss, but do not cover loss Ella could have avoided by acting reasonably."
+      },
+      "B": {
+        "text": "Nothing, because failing to mitigate defeats the whole claim.",
+        "explanation": "Wrong. Failing to mitigate removes only the avoidable part of the loss. The rest can still be recovered."
+      },
+      "C": {
+        "text": "£200, because she could reasonably have avoided the rest.",
+        "explanation": "Right. Taking the first offer would have limited the extra cost to £200. The other £700 came from unreasonably ignoring it."
+      },
+      "D": {
+        "text": "£700, because that is the difference between the two replacement prices.",
+        "explanation": "Wrong. £700 is the part she could have avoided, so it is the part she cannot recover."
+      },
+      "E": {
+        "text": "£900, but only if the hire company broke the contract deliberately.",
+        "explanation": "Wrong. Whether the breach was deliberate does not change this calculation. Ella still cannot recover avoidable loss."
+      }
+    },
+    "correctOption": "C",
+    "closestWrongOption": "A",
+    "decidingFactor": "The words \"for no good reason\". Ella acted unreasonably in ignoring the first offer, so she cannot recover the loss it would have avoided.",
+    "rule": "A claimant cannot recover loss caused by failing to take reasonable steps to mitigate after a breach.",
+    "source": "British Westinghouse Electric and Manufacturing Co Ltd v Underground Electric Railways Co of London Ltd [1912] AC 673",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "id": "",
+  "module": "Contract law",
+  "topic": "",
+  "scenario": "",
+  "question": "",
+  "options": {
+    "A": { "text": "", "explanation": "" },
+    "B": { "text": "", "explanation": "" },
+    "C": { "text": "", "explanation": "" },
+    "D": { "text": "", "explanation": "" },
+    "E": { "text": "", "explanation": "" }
+  },
+  "correctOption": "",
+  "closestWrongOption": "",
+  "decidingFactor": "",
+  "rule": "",
+  "source": "SOURCE NEEDED",
+  "status": "draft",
+  "checkedBy": null,
+  "lastChecked": null
+}

@@ -1,0 +1,474 @@
+/* Sizes use rem, so everything grows with the phone's text size setting. */
+:root {
+  color-scheme: light dark;
+  --background: #f6f7f5;
+  --surface: #ffffff;
+  --text: #1d2521;
+  --muted: #55615b;
+  --border: #cfd6d1;
+  --control-border: #7b8881;
+  --accent: #1f5f4a;
+  --on-accent: #ffffff;
+  --selected: #e6f0eb;
+  --right: #1f6b45;
+  --wrong: #a3352b;
+  --draft-background: #fff1cc;
+  --draft-text: #573f00;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #121715;
+    --surface: #1c2320;
+    --text: #e8edea;
+    --muted: #a9b5af;
+    --border: #3a4540;
+    --control-border: #7f8c86;
+    --accent: #8fd3b8;
+    --on-accent: #10231b;
+    --selected: #22352d;
+    --right: #86d6a8;
+    --wrong: #f2a196;
+    --draft-background: #41330d;
+    --draft-text: #ffe3a0;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1rem max(1rem, env(safe-area-inset-right)) 0 max(1rem, env(safe-area-inset-left));
+}
+
+h1 {
+  margin: 0.5rem 0 1rem;
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 1.125rem;
+  line-height: 1.35;
+}
+
+h3 {
+  margin-bottom: 0.25rem;
+  font-size: 1rem;
+}
+
+/* Headings only take focus from code, to move screen readers along. */
+h1:focus,
+h2:focus {
+  outline: none;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.small {
+  font-size: 0.875rem;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.card {
+  margin: 1rem 0;
+  padding: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+}
+
+.card > :first-child {
+  margin-top: 0;
+}
+
+.card > :last-child {
+  margin-bottom: 0;
+}
+
+.draft {
+  display: inline-block;
+  margin: 0;
+  padding: 0.2rem 0.6rem;
+  background: var(--draft-background);
+  color: var(--draft-text);
+  border-radius: 0.4rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.notice {
+  padding: 0.75rem 1rem;
+  background: var(--draft-background);
+  color: var(--draft-text);
+  border-radius: 0.75rem;
+}
+
+/* Buttons */
+
+button {
+  min-height: 3rem;
+  padding: 0.6rem 1rem;
+  border: 1px solid transparent;
+  border-radius: 0.75rem;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.primary,
+.secondary {
+  width: 100%;
+}
+
+.primary {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.secondary {
+  background: var(--surface);
+  color: var(--accent);
+  border-color: var(--control-border);
+}
+
+.link {
+  background: none;
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+button:disabled {
+  background: var(--surface);
+  color: var(--muted);
+  border-color: var(--border);
+  cursor: default;
+}
+
+button:focus-visible,
+.choice:has(:focus-visible) {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.stack {
+  display: grid;
+  gap: 0.6rem;
+}
+
+/* Keeps the main button within reach of a thumb. */
+.action-bar {
+  margin: 1rem -1rem 0;
+  padding: 0.75rem 1rem max(0.75rem, env(safe-area-inset-bottom));
+  background: var(--background);
+  border-top: 1px solid var(--border);
+}
+
+@media (min-height: 30rem) {
+  .action-bar {
+    position: sticky;
+    bottom: 0;
+  }
+}
+
+.note {
+  margin: 0;
+}
+
+.note:not(:empty) {
+  margin-bottom: 0.5rem;
+}
+
+/* Choices */
+
+fieldset {
+  min-width: 0;
+  margin: 1.25rem 0;
+  padding: 0;
+  border: 0;
+}
+
+legend {
+  margin-bottom: 0.6rem;
+  padding: 0;
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.choice {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  min-height: 3rem;
+  margin-top: 0.5rem;
+  padding: 0.7rem 0.9rem;
+  background: var(--surface);
+  border: 1px solid var(--control-border);
+  border-radius: 0.75rem;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.choice:has(:checked) {
+  background: var(--selected);
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+.choice input {
+  flex: none;
+  width: 1.15rem;
+  height: 1.15rem;
+  margin: 0.2rem 0 0;
+  accent-color: var(--accent);
+}
+
+.choice input:focus-visible {
+  outline: none;
+}
+
+.choice-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.hint {
+  display: block;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.deciding {
+  border-left: 0.35rem solid var(--accent);
+}
+
+.sizes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.sizes .choice {
+  flex: 1 1 5rem;
+  margin-top: 0;
+}
+
+/* Report a problem, and the lower part of Home */
+
+a {
+  color: var(--accent);
+}
+
+.report {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 1rem;
+}
+
+.report a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+}
+
+.extras {
+  padding: 0.5rem 0 max(1.5rem, env(safe-area-inset-bottom));
+}
+
+.extras summary {
+  min-height: 1.5rem;
+  color: var(--accent);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.extras summary:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.share-message:empty {
+  display: none;
+}
+
+/* Timed quiz */
+
+.timer-bar {
+  margin: -1rem -1rem 0.5rem;
+  padding: max(0.25rem, env(safe-area-inset-top)) 1rem 0.25rem;
+  background: var(--background);
+  border-bottom: 1px solid var(--border);
+}
+
+@media (min-height: 30rem) {
+  .timer-bar {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+  }
+}
+.timer {
+  font-size: 1.125rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.pair {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.pair button {
+  flex: 1 1 7rem;
+}
+
+.question-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(4.25rem, 1fr));
+  gap: 0.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.question-grid button {
+  width: 100%;
+  background: var(--surface);
+  color: var(--text);
+  border-color: var(--control-border);
+}
+
+.question-grid .blank {
+  border-style: dashed;
+}
+
+.review summary {
+  min-height: 2.75rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.review[open] summary {
+  margin-bottom: 1rem;
+}
+
+.review:last-child {
+  margin-bottom: 2rem;
+}
+
+.review summary:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.review .explained .card {
+  padding: 0.75rem;
+}
+
+.right-text {
+  color: var(--right);
+}
+
+.wrong-text {
+  color: var(--wrong);
+}
+
+/* Practice and results */
+
+.top-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.top-bar h1 {
+  margin: 0;
+  font-size: 1.125rem;
+}
+
+.top-bar .link {
+  margin-right: -1rem;
+}
+
+.verdict {
+  padding-top: 0.75rem;
+  font-size: 1.35rem;
+}
+
+.explained,
+.topic-scores {
+  padding-left: 0;
+  list-style: none;
+}
+
+.explained .right {
+  border: 2px solid var(--right);
+}
+
+.explained .wrong {
+  border: 2px dashed var(--wrong);
+}
+
+.tag {
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.right .tag {
+  color: var(--right);
+}
+
+.wrong .tag {
+  color: var(--wrong);
+}
+
+.score {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.topic-scores {
+  padding: 0.25rem 1rem;
+}
+
+.topic-scores li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 1rem;
+  padding: 0.6rem 0;
+}
+
+.topic-scores li + li {
+  border-top: 1px solid var(--border);
+}
