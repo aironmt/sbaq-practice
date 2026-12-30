@@ -1,0 +1,372 @@
+[
+  {
+    "id": "criminal-001",
+    "module": "Criminal law",
+    "topic": "Actus reus and causation",
+    "scenario": "A lifeguard who worked at a swimming pool was on holiday in another town. While walking alone on a beach, she saw a stranger struggling in the sea.\n\nShe realised that he would probably drown, and she could easily have rescued him or called for help. She decided not to get involved and walked away. The man drowned.",
+    "question": "Can the lifeguard's failure to act be the basis of liability for manslaughter?",
+    "options": {
+      "A": {
+        "text": "Yes, because her job placed her under a duty to rescue swimmers.",
+        "explanation": "Wrong. This would be right if he had been in danger at her pool while she was on duty. Her contract did not cover a beach that she was visiting on holiday."
+      },
+      "B": {
+        "text": "Yes, because she could have rescued him without any danger to herself.",
+        "explanation": "Wrong. English law has no general duty to rescue a stranger, even where it would be easy."
+      },
+      "C": {
+        "text": "No, because a failure to act can never lead to criminal liability.",
+        "explanation": "Wrong. The result is right but the reason is not. A failure to act can lead to liability where the law imposes a duty to act."
+      },
+      "D": {
+        "text": "No, because she had no legal duty to act to help him.",
+        "explanation": "Right. She did not create the danger, had no relationship with him, had not started to help and was not at work."
+      },
+      "E": {
+        "text": "Yes, because she realised that he would probably drown.",
+        "explanation": "Wrong. Realising that someone is in danger does not create a duty to act."
+      }
+    },
+    "correctOption": "D",
+    "closestWrongOption": "A",
+    "decidingFactor": "The words \"on holiday in another town\". Her duty as a lifeguard came from her contract, and it did not follow her to a different beach.",
+    "rule": "There is no general criminal liability for failing to act. Liability is possible where the defendant had a legal duty to act, for example under a contract, through a relationship or because they created the danger.",
+    "source": "R v Pittwood (1902) 19 TLR 37; R v Miller [1983] 2 AC 161",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "criminal-002",
+    "module": "Criminal law",
+    "topic": "Actus reus and causation",
+    "scenario": "A defendant stabbed a man in the leg. The man was taken to hospital, where the wound was treated. Three weeks later, it had almost completely healed and he was about to go home.\n\nThat morning, a hospital worker gave him a very large dose of a powerful drug that was meant for a different patient. He died from the effects of the drug. The defendant is charged with murder.",
+    "question": "Did the defendant cause the man's death in law?",
+    "options": {
+      "A": {
+        "text": "No, because any medical negligence breaks the chain of causation.",
+        "explanation": "Wrong. The result is right but the reason is not. Medical negligence breaks the chain only in exceptional cases."
+      },
+      "B": {
+        "text": "No, because the drug killed him independently of the stab wound.",
+        "explanation": "Right. The error had nothing to do with treating the wound, and it was powerful enough to cause death by itself. The wound was no longer a significant cause."
+      },
+      "C": {
+        "text": "Yes, because the man would not have been in hospital without the stabbing.",
+        "explanation": "Wrong. This shows only that the stabbing was a factual cause. It must also be a significant legal cause of the death."
+      },
+      "D": {
+        "text": "Yes, because negligent treatment does not normally break the chain of causation.",
+        "explanation": "Wrong. This is a correct starting point, and it would apply if the wound had still been contributing to his death. Here, the wound had almost healed and the drug alone killed him."
+      },
+      "E": {
+        "text": "Yes, because a defendant must take the victim as they find them.",
+        "explanation": "Wrong. That rule covers a weakness or belief of the victim. The man was killed by a mistake made by someone else."
+      }
+    },
+    "correctOption": "B",
+    "closestWrongOption": "D",
+    "decidingFactor": "The words \"almost completely healed\". The wound was no longer contributing to the death when the drug was given.",
+    "rule": "The defendant's act must be a significant cause of death, but need not be the only cause. Negligent medical treatment breaks the chain only if it is so independent of the defendant's act, and so powerful in causing death, that the defendant's contribution is insignificant.",
+    "source": "R v Cheshire [1991] 1 WLR 844; R v Jordan (1956) 40 Cr App R 152",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "criminal-003",
+    "module": "Criminal law",
+    "topic": "Mens rea",
+    "scenario": "A farm worker was repairing a gate with a welding torch beside a neighbour's barn, which was full of straw. He noticed that sparks were landing near the straw and realised that it might catch fire.\n\nHe thought that this was unlikely and wanted to finish before lunch, so he carried on. The straw caught fire and the barn was destroyed. He is charged with arson.",
+    "question": "Did the farm worker have the mental element for this offence?",
+    "options": {
+      "A": {
+        "text": "Yes, because he knew that there was a risk and unreasonably took it.",
+        "explanation": "Right. He saw that the straw might catch fire and had no good reason to carry on. That is recklessness."
+      },
+      "B": {
+        "text": "No, because he believed that a fire was unlikely.",
+        "explanation": "Wrong. This would be right if he had not seen any risk at all. A person can be reckless about a risk that they think is small, if it is unreasonable to take it."
+      },
+      "C": {
+        "text": "Yes, because the risk would have been obvious to a reasonable person.",
+        "explanation": "Wrong. The result is right but the reason is not. The test is whether the defendant himself saw the risk."
+      },
+      "D": {
+        "text": "No, because he did not want the barn to be damaged.",
+        "explanation": "Wrong. The offence can be committed recklessly, so he does not need to have wanted or intended the damage."
+      },
+      "E": {
+        "text": "Yes, because arson does not require any particular state of mind.",
+        "explanation": "Wrong. The result is right but the reason is not. The prosecution must prove intention or recklessness."
+      }
+    },
+    "correctOption": "A",
+    "closestWrongOption": "B",
+    "decidingFactor": "The words \"realised that it might catch fire\". Seeing the risk and unreasonably taking it is enough, even if he thought a fire was unlikely.",
+    "rule": "A person is reckless about a result if they are aware of a risk that it will occur and, in the circumstances known to them, it is unreasonable to take that risk. A risk that is obvious to others is not enough if the defendant did not see it.",
+    "source": "R v G [2003] UKHL 50; Criminal Damage Act 1971, s 1(1) and (3)",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "criminal-004",
+    "module": "Criminal law",
+    "topic": "Murder and manslaughter",
+    "scenario": "A woman's partner had been violent to her. One night, he told her that he would kill her when he woke up. She lay awake for three hours, terrified, and then lost her self-control and killed him while he slept. She is charged with murder.\n\nThe jury decides that she lost control because she feared serious violence from him, and that she was not acting out of revenge. It also decides that a woman of her age with normal self-restraint might have done the same.",
+    "question": "What is the effect of these findings?",
+    "options": {
+      "A": {
+        "text": "She is guilty of manslaughter, because he had been violent to her in the past.",
+        "explanation": "Wrong. The result is right but the reason is not. Past violence can help to explain her fear, but it is not enough without a loss of control and the other parts of the defence."
+      },
+      "B": {
+        "text": "She is guilty of murder, because he was asleep and was not an immediate threat.",
+        "explanation": "Wrong. An immediate threat matters for self-defence. For loss of control, a fear of serious violence from him can be enough."
+      },
+      "C": {
+        "text": "She is guilty of manslaughter, because she can rely on loss of control.",
+        "explanation": "Right. The findings meet each part of the defence, which reduces murder to manslaughter."
+      },
+      "D": {
+        "text": "She is not guilty of any offence, because loss of control is a complete defence.",
+        "explanation": "Wrong. Loss of control is only a partial defence. It reduces murder to manslaughter."
+      },
+      "E": {
+        "text": "She is guilty of murder, because her loss of control was not sudden.",
+        "explanation": "Wrong. This reflects the older law on provocation. The statute now says that the loss of control does not have to be sudden."
+      }
+    },
+    "correctOption": "C",
+    "closestWrongOption": "E",
+    "decidingFactor": "The words \"lay awake for three hours\". The delay does not defeat the defence, because the loss of control does not have to be sudden.",
+    "rule": "Loss of control reduces murder to manslaughter if the killing resulted from a loss of self-control with a qualifying trigger, such as a fear of serious violence from the victim, and a person of the defendant's sex and age, with normal tolerance and self-restraint, might have reacted similarly. It need not be sudden, but it does not cover a considered desire for revenge.",
+    "source": "Coroners and Justice Act 2009, ss 54 and 55",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "criminal-005",
+    "module": "Criminal law",
+    "topic": "Murder and manslaughter",
+    "scenario": "A driver was angry with a cyclist at a set of traffic lights. He leaned out of his window and shouted that he was about to get out and punch him. He only wanted to frighten him, and he drove away.\n\nThe cyclist, who was 25 and looked healthy, died from the shock because of a serious heart condition. Nobody at the scene could have known about it. The jury decides that, without the condition, there was no risk of physical harm.",
+    "question": "Was the threat a \"dangerous\" act for the purposes of unlawful act manslaughter?",
+    "options": {
+      "A": {
+        "text": "No, because the driver did not touch the cyclist.",
+        "explanation": "Wrong. The result is right but the reason is not. An act can be dangerous without any contact, for example if it could make someone jump into traffic."
+      },
+      "B": {
+        "text": "Yes, because the threat did in fact cause a death.",
+        "explanation": "Wrong. The result does not prove that the act was dangerous. The question is what a sober and reasonable person would have recognised at the time."
+      },
+      "C": {
+        "text": "Yes, because the driver must take the cyclist as he finds him.",
+        "explanation": "Wrong. That rule is about causation. It does not add hidden facts to the test of whether the act was dangerous."
+      },
+      "D": {
+        "text": "No, because a reasonable person at the scene would not have seen a risk of harm.",
+        "explanation": "Right. A sober and reasonable person would not have known about the heart condition, and nothing else made physical harm likely."
+      },
+      "E": {
+        "text": "No, because the driver did not realise that the cyclist might be harmed.",
+        "explanation": "Wrong. The result is right but the reason is not. The test does not depend on what the defendant himself realised."
+      }
+    },
+    "correctOption": "D",
+    "closestWrongOption": "C",
+    "decidingFactor": "The words \"Nobody at the scene could have known about it\". The test uses what a reasonable person at the scene would have known, so the hidden condition is ignored.",
+    "rule": "For unlawful act manslaughter, the act is dangerous if all sober and reasonable people would inevitably recognise that it exposes the victim to the risk of some physical harm. They are taken to know what could be seen at the scene, but not a hidden condition.",
+    "source": "R v Church [1966] 1 QB 59; R v Dawson (1985) 81 Cr App R 150; compare R v Watson [1989] 1 WLR 684",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "criminal-006",
+    "module": "Criminal law",
+    "topic": "Non-fatal offences",
+    "scenario": "A defendant ran towards a man, shouting and raising a metal bar. He only wanted to frighten him, and it did not occur to him that the man might be injured.\n\nThe man believed that he was about to be hit. He climbed over a garden wall to escape, fell and broke his wrist. The jury decides that trying to escape in this way was a foreseeable reaction.",
+    "question": "Is the defendant guilty of assault occasioning actual bodily harm?",
+    "options": {
+      "A": {
+        "text": "Yes, because he meant to frighten the man, and this led to the injury.",
+        "explanation": "Right. He intentionally made the man expect immediate violence, which is an assault. The injury resulted from a foreseeable attempt to escape."
+      },
+      "B": {
+        "text": "No, because he did not foresee that the man might be injured.",
+        "explanation": "Wrong. This might matter for a more serious offence. For this one, he needs only the state of mind for the assault."
+      },
+      "C": {
+        "text": "No, because he did not touch the man at any time.",
+        "explanation": "Wrong. Making someone expect immediate unlawful violence is an assault, even without contact."
+      },
+      "D": {
+        "text": "No, because the man chose to climb the wall.",
+        "explanation": "Wrong. A foreseeable attempt to escape does not break the chain of causation."
+      },
+      "E": {
+        "text": "Yes, because he should have realised that the man might be injured.",
+        "explanation": "Wrong. The result is right but the reason is not. The prosecution does not have to prove that he foresaw injury or should have done so."
+      }
+    },
+    "correctOption": "A",
+    "closestWrongOption": "B",
+    "decidingFactor": "The words \"He only wanted to frighten him\". This is the state of mind for an assault, and nothing further is needed about the injury.",
+    "rule": "For assault occasioning actual bodily harm, the prosecution must prove an assault or battery, with the state of mind for it, which caused actual bodily harm. It need not prove that the defendant foresaw any harm. A victim's reasonably foreseeable attempt to escape does not break the chain.",
+    "source": "Offences against the Person Act 1861, s 47; R v Savage; DPP v Parmenter [1992] 1 AC 699; R v Roberts (1971) 56 Cr App R 95",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "criminal-007",
+    "module": "Criminal law",
+    "topic": "Non-fatal offences",
+    "scenario": "During an argument at work, a defendant deliberately drew the blade of a small craft knife across a colleague's hand. She wanted to give him a shallow cut to teach him a lesson, and did not want to cause serious harm.\n\nThe blade cut through the skin. The wound needed three stitches and healed within two weeks. The defendant has no defence.",
+    "question": "What is the most serious offence under the Offences against the Person Act 1861 of which she is guilty?",
+    "options": {
+      "A": {
+        "text": "Section 18, because she used a weapon to cause the injury.",
+        "explanation": "Wrong. A weapon can be evidence of an intention to cause serious harm, but here she had no such intention."
+      },
+      "B": {
+        "text": "Section 47, because the injury was not a serious one.",
+        "explanation": "Wrong. A cut through the whole skin is a wound, however minor, so the more serious offence in section 20 is available."
+      },
+      "C": {
+        "text": "Section 20, because she caused a wound and foresaw some harm.",
+        "explanation": "Right. The cut broke the skin, and she intended some harm but not serious harm."
+      },
+      "D": {
+        "text": "Section 18, because she caused a wound and intended to do so.",
+        "explanation": "Wrong. This is tempting, but an intention to wound is not enough for section 18. On these facts, she would need to intend serious harm."
+      },
+      "E": {
+        "text": "Section 20, because no state of mind is required once there is a wound.",
+        "explanation": "Wrong. The offence is right but the reason is not. She must at least foresee that some harm might result."
+      }
+    },
+    "correctOption": "C",
+    "closestWrongOption": "D",
+    "decidingFactor": "The words \"did not want to cause serious harm\". Without that intention, section 18 is not made out, even though she meant to cut him.",
+    "rule": "Section 20 covers a wound, which is a break in the whole skin, where the defendant intended or foresaw some physical harm. Section 18 requires an intention to cause grievous bodily harm, or to resist or prevent a lawful arrest or detention. An intention only to wound is not enough.",
+    "source": "Offences against the Person Act 1861, ss 18 and 20; R v Taylor [2009] EWCA Crim 544; R v Savage; DPP v Parmenter [1992] 1 AC 699",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "criminal-008",
+    "module": "Criminal law",
+    "topic": "Theft and related offences",
+    "scenario": "A theatre emailed its volunteers to say that it would give away some old costumes at an event the following month. One volunteer read the email too quickly. He genuinely believed that the theatre was happy for volunteers to take costumes immediately.\n\nHe openly took a coat worth £400 home with him. Anyone who had read the email carefully would have understood it. He is charged with theft.",
+    "question": "Was the volunteer dishonest when he took the coat?",
+    "options": {
+      "A": {
+        "text": "No, because he did not think that he was doing anything wrong.",
+        "explanation": "Wrong. The result is right but the reason is not. A defendant's own view of what is honest does not decide the question."
+      },
+      "B": {
+        "text": "No, because he genuinely believed that the theatre had agreed to it.",
+        "explanation": "Right. His conduct is judged on the facts as he believed them to be. Taking something that the owner has agreed to give away is not dishonest."
+      },
+      "C": {
+        "text": "Yes, because a reasonable person would have read the email properly.",
+        "explanation": "Wrong. This treats a careless mistake as dishonest. The volunteer's belief about the facts must be genuine, but does not have to be reasonable."
+      },
+      "D": {
+        "text": "Yes, because the theatre had not in fact agreed to it.",
+        "explanation": "Wrong. The lack of consent does not prove dishonesty. What matters is what he genuinely believed."
+      },
+      "E": {
+        "text": "Yes, because the coat was too valuable for him to assume that it was free.",
+        "explanation": "Wrong. The value might make his belief harder to accept, but we are told that it was genuine."
+      }
+    },
+    "correctOption": "B",
+    "closestWrongOption": "C",
+    "decidingFactor": "The words \"genuinely believed\". His belief about the facts comes first, and ordinary standards are then applied to the situation as he believed it to be.",
+    "rule": "To decide whether a person was dishonest, first find out what they actually knew or believed about the facts. The belief must be genuine but need not be reasonable. Then apply the standards of ordinary decent people. For theft, a person is not dishonest if they believe that the owner would consent if they knew of the taking and its circumstances.",
+    "source": "Theft Act 1968, s 2(1)(b); Ivey v Genting Casinos (UK) Ltd [2017] UKSC 67; R v Barton and Booth [2020] EWCA Crim 575",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "criminal-009",
+    "module": "Criminal law",
+    "topic": "Theft and related offences",
+    "scenario": "A man was drinking coffee in a busy café. When the staff were not looking, he went through a door marked \"Staff only\" into the office, planning to steal any cash that he found there.\n\nThe office was empty and there was no cash. He went back to his table, finished his coffee and left. He took nothing.",
+    "question": "Is the man guilty of burglary?",
+    "options": {
+      "A": {
+        "text": "No, because he had permission to be in the café.",
+        "explanation": "Wrong. This would be right if he had stayed in the public area. His permission did not cover the office, which is a separate part of the building."
+      },
+      "B": {
+        "text": "No, because he did not steal anything.",
+        "explanation": "Wrong. One form of burglary is complete when a person enters as a trespasser with the necessary intention. Nothing has to be stolen."
+      },
+      "C": {
+        "text": "Yes, under section 9(1)(b), because he entered as a trespasser and then stole.",
+        "explanation": "Wrong. The result is right but the provision is not. He did not steal anything after he entered."
+      },
+      "D": {
+        "text": "No, because there was no cash in the office for him to steal.",
+        "explanation": "Wrong. What matters is his intention when he entered. It makes no difference that there was nothing there that he wanted."
+      },
+      "E": {
+        "text": "Yes, under section 9(1)(a), because he entered the office intending to steal.",
+        "explanation": "Right. He entered a part of the building as a trespasser, and he already intended to steal."
+      }
+    },
+    "correctOption": "E",
+    "closestWrongOption": "A",
+    "decidingFactor": "The words \"into the office\". The sign on the door shows that it was a separate part of the building where he had no permission to go.",
+    "rule": "A person commits burglary by entering a building, or part of a building, as a trespasser with the intention of stealing, inflicting grievous bodily harm or doing unlawful damage. The offence is complete on entry, even if there is nothing worth stealing.",
+    "source": "Theft Act 1968, s 9(1)(a) and (2); R v Walkington [1979] 1 WLR 1169",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "criminal-010",
+    "module": "Criminal law",
+    "topic": "Self-defence",
+    "scenario": "At a wedding reception, a guest threatened to \"sort out\" the defendant after an argument. The defendant then chose to drink heavily for several hours.\n\nLater, in a dimly lit car park, the guest walked towards him and reached into his jacket. The defendant honestly believed that the guest was pulling out a knife, and punched him once, breaking his cheekbone. The guest had been reaching for his phone. The defendant accepts that he would not have made this mistake sober. He is charged under section 20 of the Offences against the Person Act 1861.",
+    "question": "Can the defendant rely on his belief that he was about to be attacked to establish self-defence?",
+    "options": {
+      "A": {
+        "text": "No, because he struck before any attack on him had begun.",
+        "explanation": "Wrong. The result is right but the reason is not. A person may strike first if they believe that they are about to be attacked."
+      },
+      "B": {
+        "text": "Yes, because the earlier threat made his mistake a reasonable one.",
+        "explanation": "Wrong. The threat helps to explain why he was afraid, but he accepts that the drink caused the mistake."
+      },
+      "C": {
+        "text": "Yes, because he honestly believed that he was about to be attacked.",
+        "explanation": "Wrong. This would be right if he had been sober, as long as the force was reasonable. An honest mistake cannot be relied on if it was caused by voluntary drinking."
+      },
+      "D": {
+        "text": "No, because a mistaken belief in an attack must be a reasonable one.",
+        "explanation": "Wrong. The result is right but the reason is not. The belief must be genuine, but does not have to be reasonable."
+      },
+      "E": {
+        "text": "No, because his mistake was the result of his voluntary drinking.",
+        "explanation": "Right. The law allows a defendant to rely on a genuine mistake, but not on one caused by voluntary intoxication."
+      }
+    },
+    "correctOption": "E",
+    "closestWrongOption": "C",
+    "decidingFactor": "The words \"would not have made this mistake sober\". They link the mistake to his drinking, so he cannot rely on it.",
+    "rule": "Whether force was reasonable is judged on the circumstances as the defendant genuinely believed them to be, even if the belief was mistaken and unreasonable. A mistaken belief caused by voluntary intoxication cannot be relied on.",
+    "source": "Criminal Justice and Immigration Act 2008, s 76(3) to (5); on striking first, Beckford v R [1988] AC 130 (PC)",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  }
+]

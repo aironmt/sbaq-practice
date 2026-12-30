@@ -48,7 +48,7 @@ export function QuestionIntro({ question, label }: { question: Question; label: 
       <p className="muted small">
         {label} · {question.topic}
       </p>
-      <p>{question.scenario}</p>
+      <p className="scenario">{question.scenario}</p>
     </>
   )
 }
