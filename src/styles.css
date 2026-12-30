@@ -127,6 +127,10 @@ h2:focus {
   margin-bottom: 0;
 }
 
+.scenario {
+  white-space: pre-line;
+}
+
 .draft {
   display: inline-block;
   margin: 0;
