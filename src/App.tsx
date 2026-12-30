@@ -1,7 +1,8 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { goHome, readPage, useHash } from './pages.ts'
 import { questions, questionsById } from './questions/index.ts'
 import { checkAndRecord, recordFinishedTimed } from './quiz/mistakes.ts'
-import { shuffle } from './quiz/pick.ts'
+import { getModules, shuffle } from './quiz/pick.ts'
 import {
   finishTimed,
   goNext,
@@ -13,13 +14,19 @@ import {
   type SessionMode,
 } from './quiz/session.ts'
 import { recordActivity } from './quiz/stats.ts'
+import { ConfirmNew } from './screens/ConfirmNew.tsx'
 import { Home } from './screens/Home.tsx'
+import { Menu } from './screens/Menu.tsx'
 import { Practice } from './screens/Practice.tsx'
 import { Results } from './screens/Results.tsx'
+import { Settings } from './screens/Settings.tsx'
+import { Setup } from './screens/Setup.tsx'
 import { Timed } from './screens/Timed.tsx'
+import { applySettings } from './settings.ts'
 import { loadState, saveState, type AppState } from './storage.ts'
 
 const validIds = new Set(questionsById.keys())
+const moduleNames = getModules(questions).map(({ module }) => module)
 const TICK_MS = 1000
 // A longer gap means the phone was asleep or the app was frozen, so don't charge for it.
 const LONGEST_TICK_MS = 2 * TICK_MS
@@ -28,7 +35,28 @@ export function App() {
   const [state, setState] = useState(() => loadState(validIds))
   const [canSave, setCanSave] = useState(true)
   const latest = useRef(state)
-  const { session, open, mistakes, stats } = state
+  const { session, open, mistakes, stats, settings } = state
+  const unfinished = session && !session.finished ? session : null
+  // The quiz waiting for the user to agree to end their unfinished one.
+  const [waiting, setWaiting] = useState<{ mode: SessionMode; ids: string[] } | null>(null)
+  const hash = useHash()
+  const page = readPage(hash, moduleNames)
+
+  useLayoutEffect(() => applySettings(settings), [settings])
+
+  // Move screen readers and the scroll position to the top of each new page. Quizzes do their own.
+  const view = session && open ? 'quiz' : waiting ? 'confirm' : hash
+  const lastView = useRef(view)
+  useEffect(() => {
+    if (lastView.current === view) return
+    lastView.current = view
+    if (view === 'quiz') return
+    document.querySelector('h1')?.focus({ preventScroll: true })
+    window.scrollTo(0, 0)
+  }, [view])
+
+  // The Back button drops the question about ending a quiz.
+  useEffect(() => setWaiting(null), [hash])
 
   // Every change comes through here and is saved before the screen updates. It works from the
   // latest state, so a tap and a tick of the clock can never undo each other.
@@ -80,8 +108,18 @@ export function App() {
     }
   }, [clockRunning])
 
-  const start = (mode: SessionMode, ids: string[]) =>
-    update(() => ({ session: startSession(ids, mode), open: true }))
+  function start(mode: SessionMode, ids: string[]) {
+    update((current) => ({
+      session: startSession(ids, mode, current.settings.extraTime),
+      open: true,
+    }))
+    setWaiting(null)
+    goHome() // So leaving the quiz returns to Home.
+  }
+  function request(mode: SessionMode, ids: string[]) {
+    if (unfinished) setWaiting({ mode, ids })
+    else start(mode, ids)
+  }
   const leave = () => update(() => ({ open: false }))
 
   let screen
@@ -123,14 +161,42 @@ export function App() {
         onHome={leave}
       />
     )
+  } else if (waiting) {
+    screen = (
+      <ConfirmNew
+        onConfirm={() => start(waiting.mode, waiting.ids)}
+        onCancel={() => setWaiting(null)}
+      />
+    )
+  } else if (page.name === 'setup') {
+    screen = (
+      <Setup
+        key={hash}
+        bank={questions}
+        module={page.module}
+        extraTime={settings.extraTime}
+        onStart={request}
+      />
+    )
+  } else if (page.name === 'menu') {
+    screen = <Menu stats={stats} />
+  } else if (page.name === 'settings') {
+    screen = (
+      <Settings
+        settings={settings}
+        onChange={(change) =>
+          update((current) => ({ settings: { ...current.settings, ...change } }))
+        }
+      />
+    )
   } else {
     screen = (
       <Home
         bank={questions}
-        unfinished={session && !session.finished ? session : null}
+        unfinished={unfinished}
         mistakeIds={Object.keys(mistakes)}
-        stats={stats}
-        onStart={start}
+        examDate={settings.examDate}
+        onStart={request}
         onResume={() => update(() => ({ open: true }))}
       />
     )

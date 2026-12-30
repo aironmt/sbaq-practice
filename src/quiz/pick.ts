@@ -24,6 +24,23 @@ export function getTopics(bank: Question[]): Topic[] {
   return [...topics.values()]
 }
 
+export interface Module {
+  module: string
+  count: number
+  topics: number
+}
+
+export function getModules(bank: Question[]): Module[] {
+  const modules = new Map<string, Module>()
+  for (const { module, count } of getTopics(bank)) {
+    const existing = modules.get(module) ?? { module, count: 0, topics: 0 }
+    modules.set(module, existing)
+    existing.count += count
+    existing.topics += 1
+  }
+  return [...modules.values()]
+}
+
 export function shuffle<T>(items: readonly T[], random: () => number = Math.random): T[] {
   const result = [...items]
   for (let last = result.length - 1; last > 0; last -= 1) {

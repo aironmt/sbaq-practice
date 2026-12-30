@@ -2,8 +2,9 @@
 // version of the app, so everything is checked when it is read back.
 import { OPTION_LETTERS, type OptionLetter } from './questions/types.ts'
 import { CORRECT_TO_CLEAR, type Mistakes } from './quiz/mistakes.ts'
-import { MS_PER_QUESTION, type Session, type SessionMode } from './quiz/session.ts'
+import { timeAllowed, type Session, type SessionMode } from './quiz/session.ts'
 import type { Stats } from './quiz/stats.ts'
+import { DEFAULT_SETTINGS, isExamDate, isExtraTime, type Settings } from './settings.ts'
 
 export interface AppState {
   session: Session | null
@@ -11,6 +12,7 @@ export interface AppState {
   open: boolean
   mistakes: Mistakes
   stats: Stats
+  settings: Settings
 }
 
 type Store = Pick<Storage, 'getItem' | 'setItem'>
@@ -23,6 +25,7 @@ const EMPTY: AppState = {
   open: false,
   mistakes: {},
   stats: { days: [], answered: 0 },
+  settings: DEFAULT_SETTINGS,
 }
 
 // Some browsers throw an error just for mentioning localStorage, so look it up lazily.
@@ -41,8 +44,7 @@ function readMode(value: unknown): SessionMode {
   return value === 'finalTwo' || value === 'timed' ? value : 'practice'
 }
 
-function readTimeLeft(value: unknown, questionCount: number): number {
-  const limit = questionCount * MS_PER_QUESTION
+function readTimeLeft(value: unknown, limit: number): number {
   if (typeof value !== 'number' || !Number.isFinite(value)) return limit
   return Math.min(Math.max(value, 0), limit)
 }
@@ -66,6 +68,8 @@ function readSession(value: unknown, validIds: ReadonlySet<string>): Session | n
 
   const mode = readMode(value.mode)
   const isTimed = mode === 'timed'
+  const extraTime = isTimed && isExtraTime(value.extraTime) ? value.extraTime : 0
+  const timeLimit = timeAllowed(questionIds.length, extraTime)
   const savedId = typeof value.position === 'number' ? savedIds[value.position] : undefined
   let position = questionIds.findIndex((id) => id === savedId)
   const sameQuestion = position !== -1
@@ -84,7 +88,8 @@ function readSession(value: unknown, validIds: ReadonlySet<string>): Session | n
     selected: canSelect ? toLetter(value.selected) : null,
     position,
     finished,
-    remainingMs: isTimed ? readTimeLeft(value.remainingMs, questionIds.length) : null,
+    remainingMs: isTimed ? readTimeLeft(value.remainingMs, timeLimit) : null,
+    extraTime,
   }
 }
 
@@ -109,6 +114,18 @@ function readStats(value: unknown): Stats {
   return { days: [...new Set(days.filter(isDate))], answered: validCount ? answered : 0 }
 }
 
+/** Any setting that is missing or damaged goes back to its default. */
+function readSettings(value: unknown): Settings {
+  if (!isObject(value)) return DEFAULT_SETTINGS
+  const { theme, textSize, extraTime, examDate } = value
+  return {
+    theme: theme === 'light' || theme === 'dark' ? theme : 'system',
+    textSize: textSize === 'large' || textSize === 'largest' ? textSize : 'normal',
+    extraTime: isExtraTime(extraTime) ? extraTime : 0,
+    examDate: isExamDate(examDate) ? examDate : null,
+  }
+}
+
 export function loadState(validIds: ReadonlySet<string>, getStore = deviceStore): AppState {
   try {
     const text = getStore().getItem(STORAGE_KEY)
@@ -120,6 +137,7 @@ export function loadState(validIds: ReadonlySet<string>, getStore = deviceStore)
       open: session !== null && data.open === true,
       mistakes: readMistakes(data.mistakes, validIds),
       stats: readStats(data.stats),
+      settings: readSettings(data.settings),
     }
   } catch {
     return EMPTY
