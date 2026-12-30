@@ -23,6 +23,8 @@ export interface Session {
   finished: boolean
   /** Time left in a timed quiz. Null in the other modes. */
   remainingMs: number | null
+  /** Extra time given when the quiz started, as a percentage. */
+  extraTime: number
 }
 
 export interface TopicScore {
@@ -39,7 +41,15 @@ export interface Results {
   topics: TopicScore[]
 }
 
-export function startSession(questionIds: string[], mode: SessionMode = 'practice'): Session {
+export function timeAllowed(questionCount: number, extraTime = 0): number {
+  return Math.round((questionCount * MS_PER_QUESTION * (100 + extraTime)) / 100)
+}
+
+export function startSession(
+  questionIds: string[],
+  mode: SessionMode = 'practice',
+  extraTime = 0,
+): Session {
   const unique = [...new Set(questionIds)]
   if (unique.length === 0) throw new Error('A quiz needs at least one question')
   return {
@@ -49,7 +59,8 @@ export function startSession(questionIds: string[], mode: SessionMode = 'practic
     selected: null,
     position: 0,
     finished: false,
-    remainingMs: mode === 'timed' ? unique.length * MS_PER_QUESTION : null,
+    remainingMs: mode === 'timed' ? timeAllowed(unique.length, extraTime) : null,
+    extraTime: mode === 'timed' ? extraTime : 0,
   }
 }
 

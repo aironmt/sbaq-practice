@@ -1,6 +1,6 @@
 /* Sizes use rem, so everything grows with the phone's text size setting. */
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
   --background: #f6f7f5;
   --surface: #ffffff;
   --text: #1d2521;
@@ -16,8 +16,10 @@
   --draft-text: #573f00;
 }
 
+/* The dark colours appear twice: for phones set to dark, and for dark chosen in Settings. */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
     --background: #121715;
     --surface: #1c2320;
     --text: #e8edea;
@@ -32,6 +34,23 @@
     --draft-background: #41330d;
     --draft-text: #ffe3a0;
   }
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --background: #121715;
+  --surface: #1c2320;
+  --text: #e8edea;
+  --muted: #a9b5af;
+  --border: #3a4540;
+  --control-border: #7f8c86;
+  --accent: #8fd3b8;
+  --on-accent: #10231b;
+  --selected: #22352d;
+  --right: #86d6a8;
+  --wrong: #f2a196;
+  --draft-background: #41330d;
+  --draft-text: #ffe3a0;
 }
 
 * {
@@ -219,8 +238,10 @@ legend {
   line-height: 1.35;
 }
 
+/* With very large text, wrapping gives the words the full width. */
 .choice {
   display: flex;
+  flex-wrap: wrap;
   align-items: flex-start;
   gap: 0.75rem;
   min-height: 3rem;
@@ -252,7 +273,7 @@ legend {
 }
 
 .choice-text {
-  flex: 1;
+  flex: 1 1 2.5em;
   min-width: 0;
 }
 
@@ -272,16 +293,109 @@ legend {
   gap: 0.5rem;
 }
 
+.sizes .choice-text {
+  flex-basis: 0;
+}
+
 .sizes .choice {
   flex: 1 1 5rem;
   margin-top: 0;
 }
 
-/* Report a problem, and the lower part of Home */
+/* Home, Menu and Settings */
 
 a {
   color: var(--accent);
 }
+
+a:focus-visible,
+input:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.home-bar h1 {
+  font-size: 1.5rem;
+}
+
+.menu-link,
+.page-header a,
+.countdown a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 3rem;
+  font-weight: 600;
+}
+
+.menu-link,
+.page-header a {
+  text-decoration: none;
+}
+
+.page-header h1 {
+  margin-top: 0;
+}
+
+.countdown {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 1rem;
+  padding: 0.25rem 1rem;
+}
+
+.links {
+  display: grid;
+  gap: 0.6rem;
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.links a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 4rem;
+  padding: 0.7rem 1rem;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--control-border);
+  border-radius: 0.75rem;
+  text-decoration: none;
+}
+
+.field {
+  margin: 1.25rem 0;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.field input {
+  width: 100%;
+  min-width: 0;
+  min-height: 3rem;
+  padding: 0.6rem 0.9rem;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--control-border);
+  border-radius: 0.75rem;
+  font: inherit;
+}
+
+.last {
+  padding-bottom: max(1.5rem, env(safe-area-inset-bottom));
+}
+
+/* Report a problem, and the lower part of Home */
 
 .report {
   display: flex;

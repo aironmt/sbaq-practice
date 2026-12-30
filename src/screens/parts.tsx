@@ -3,6 +3,44 @@ import { config } from '../config.ts'
 import { OPTION_LETTERS, type OptionLetter, type Question } from '../questions/types.ts'
 import { reportLink } from '../report.ts'
 
+export function PageHeader(props: { title: string; back: string; href: string }) {
+  return (
+    <header className="page-header">
+      <a href={props.href}>
+        <span aria-hidden="true">‹</span> {props.back}
+      </a>
+      <h1 tabIndex={-1}>{props.title}</h1>
+    </header>
+  )
+}
+
+interface ChoiceProps {
+  name: string
+  label: string
+  hint?: string
+  count?: number
+  checked: boolean
+  onChange: () => void
+}
+
+export function Choice({ name, label, hint, count, checked, onChange }: ChoiceProps) {
+  return (
+    <label className="choice">
+      <input type="radio" name={name} checked={checked} onChange={onChange} />
+      <span className="choice-text">
+        {label}
+        {hint && <span className="hint">{hint}</span>}
+      </span>
+      {count !== undefined && (
+        <span className="muted">
+          {count}
+          <span className="visually-hidden"> available</span>
+        </span>
+      )}
+    </label>
+  )
+}
+
 export function QuestionIntro({ question, label }: { question: Question; label: string }) {
   return (
     <>

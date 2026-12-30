@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { checkAnswer, goNext, moveTo, selectOption, spendTime, startSession } from '../src/quiz/session.ts'
+import { DEFAULT_SETTINGS, type Settings } from '../src/settings.ts'
 import { loadState, saveState, STORAGE_KEY, type AppState } from '../src/storage.ts'
 
 const ids = new Set(['q1', 'q2', 'q3'])
@@ -8,6 +9,7 @@ const nothing: AppState = {
   open: false,
   mistakes: {},
   stats: { days: [], answered: 0 },
+  settings: DEFAULT_SETTINGS,
 }
 
 function fakeStore(initial?: string) {
@@ -35,7 +37,13 @@ describe('saving progress', () => {
     for (const session of [finalTwo, afterOne, selected, checked, finished]) {
       const store = fakeStore()
       const stats = { days: ['2027-01-31'], answered: 4 }
-      const state = { session, open: true, mistakes: { q2: 0, q3: 1 }, stats }
+      const settings: Settings = {
+        theme: 'dark',
+        textSize: 'large',
+        extraTime: 25,
+        examDate: '2027-05-14',
+      }
+      const state = { session, open: true, mistakes: { q2: 0, q3: 1 }, stats, settings }
       expect(saveState(state, store)).toBe(true)
       expect(loadState(ids, store)).toEqual(state)
     }
@@ -54,7 +62,7 @@ describe('saving progress', () => {
   })
 
   it('opens a quiz saved before Mistakes and Final Two existed', () => {
-    const { mode: _mode, remainingMs: _time, ...oldSession } = afterOne
+    const { mode: _mode, remainingMs: _time, extraTime: _extra, ...oldSession } = afterOne
     const store = fakeStore(JSON.stringify({ version: 1, session: oldSession, open: true }))
     expect(loadState(ids, store)).toEqual({ ...nothing, session: afterOne, open: true })
   })
@@ -100,6 +108,7 @@ describe('saving progress', () => {
       position: 1,
       finished: false,
       remainingMs: null,
+      extraTime: 0,
     })
     // Only answered questions are left, so go to the results.
     expect(loadState(new Set(['q1']), store).session).toMatchObject({ position: 0, finished: true })
@@ -112,6 +121,28 @@ describe('saving progress', () => {
     saveState({ ...nothing, session, open: true }, store)
     expect(loadState(ids, store).session).toEqual(session)
     expect(session.remainingMs).toBe(2 * 108_000 - 5000)
+  })
+
+  it('keeps extra time when a quiz is reopened, even if Settings has changed since', () => {
+    const session = startSession(['q1', 'q2'], 'timed', 25)
+    const store = fakeStore()
+    saveState({ ...nothing, session, open: true }, store)
+    expect(loadState(ids, store).session).toEqual(session)
+    expect(session.remainingMs).toBe(270_000)
+  })
+
+  it('repairs each damaged setting without losing the others', () => {
+    const load = (settings: unknown) =>
+      loadState(ids, fakeStore(JSON.stringify({ version: 1, settings }))).settings
+    expect(load({ theme: 'pink', textSize: 9, extraTime: -5, examDate: '2027-05-14' })).toEqual({
+      ...DEFAULT_SETTINGS,
+      examDate: '2027-05-14',
+    })
+    expect(load({ theme: 'dark', extraTime: 101, examDate: '2027-02-31' })).toEqual({
+      ...DEFAULT_SETTINGS,
+      theme: 'dark',
+    })
+    expect(load('x')).toEqual(DEFAULT_SETTINGS)
   })
 
   it('repairs an impossible time left', () => {

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { OptionLetter } from '../src/questions/types.ts'
-import { getTopics, pickQuestionIds, topicKey } from '../src/quiz/pick.ts'
+import { getModules, getTopics, pickQuestionIds, topicKey } from '../src/quiz/pick.ts'
 import {
   checkAnswer,
   getResults,
@@ -40,6 +40,10 @@ describe('choosing questions', () => {
       ['Module one', 'Terms', 2],
       ['Module one', 'Remedies', 1],
       ['Tort', 'Remedies', 1],
+    ])
+    expect(getModules([...bank, fakeQuestion('q4', 'Remedies', 'Tort')])).toEqual([
+      { module: 'Module one', count: 3, topics: 2 },
+      { module: 'Tort', count: 1, topics: 1 },
     ])
   })
 })
