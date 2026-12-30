@@ -1,0 +1,372 @@
+[
+  {
+    "id": "tort-001",
+    "module": "Tort law",
+    "topic": "Duty of care",
+    "scenario": "Two police officers decide to arrest a suspected thief in a crowded market. They expect him to run, but grab him while shoppers are standing right beside him. He breaks free and knocks over Mrs Bello, a shopper, who is injured. She sues the police in negligence.",
+    "question": "Did the officers owe Mrs Bello a duty of care?",
+    "options": {
+      "A": {
+        "text": "No, because the police do not normally owe a duty to protect people from harm caused by others.",
+        "explanation": "Wrong. That is the normal rule when the police simply fail to protect someone. Here the officers' own actions put Mrs Bello in danger."
+      },
+      "B": {
+        "text": "Yes, because their own actions created a reasonably foreseeable risk of injury to her.",
+        "explanation": "Right. Ordinary negligence principles apply to the police. The officers acted in a way that foreseeably exposed people close by to injury."
+      },
+      "C": {
+        "text": "No, because the police cannot be sued in negligence for how they carry out an arrest.",
+        "explanation": "Wrong. The police have no general immunity of this kind. They can owe a duty under the ordinary principles of negligence."
+      },
+      "D": {
+        "text": "Yes, because the police owe every member of the public a duty to protect them from criminals.",
+        "explanation": "Wrong. The result is right but the reason is not. There is normally no duty to protect people from harm by others, without something more such as an assumption of responsibility."
+      },
+      "E": {
+        "text": "Yes, but only if a court first decides that a new duty would be fair, just and reasonable.",
+        "explanation": "Wrong. Courts consider that when a type of case is new. Causing foreseeable physical injury by a careless act is already covered by established principles."
+      }
+    },
+    "correctOption": "B",
+    "closestWrongOption": "A",
+    "decidingFactor": "The words \"grab him while shoppers are standing right beside him\". The officers created the danger by acting, instead of only failing to prevent it.",
+    "rule": "The police owe a duty of care under ordinary negligence principles. They can be liable for foreseeable injury resulting from their own careless acts, but do not normally owe a duty to protect people from dangers they did not create.",
+    "source": "Robinson v Chief Constable of West Yorkshire Police [2018] UKSC 4",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "tort-002",
+    "module": "Tort law",
+    "topic": "Duty of care",
+    "scenario": "A hospital negligently fails to diagnose Martin's heart disease. Three months later he collapses at home and dies of a heart attack caused by the disease. His daughter Isla is with him and sees it happen. She develops a recognised psychiatric illness as a result and sues the hospital for her own illness.",
+    "question": "Did the hospital owe Isla a duty of care in respect of her psychiatric illness?",
+    "options": {
+      "A": {
+        "text": "Yes, because she had a close tie to Martin and saw his death for herself.",
+        "explanation": "Wrong. Both of those matter where a person witnesses an accident. They are not enough here, because Martin died of a disease and not in an accident."
+      },
+      "B": {
+        "text": "Yes, because it was foreseeable that a close relative would be badly affected.",
+        "explanation": "Wrong. Foreseeability is not enough by itself. The law sets extra limits on claims by people who become ill because of another person's injury or death."
+      },
+      "C": {
+        "text": "No, because a close tie of love and affection cannot be presumed between a parent and child.",
+        "explanation": "Wrong. The result is right but the reason is not. A close tie can be presumed between parent and child."
+      },
+      "D": {
+        "text": "No, because Martin died of a disease and not in an accident.",
+        "explanation": "Right. A doctor's duty to a patient does not normally extend to protecting relatives from the effect of seeing the patient die of an illness."
+      },
+      "E": {
+        "text": "No, because damages are never available for psychiatric illness without a physical injury.",
+        "explanation": "Wrong. The result is right but the reason is not. Damages can be recovered for a recognised psychiatric illness alone if the legal requirements are met."
+      }
+    },
+    "correctOption": "D",
+    "closestWrongOption": "A",
+    "decidingFactor": "The words \"a heart attack caused by the disease\". Isla saw the result of an untreated illness, not an accident.",
+    "rule": "A person who suffers psychiatric illness from another's injury or death must generally have a close tie to the victim and witness an accident, or its immediate aftermath, with their own senses. Seeing a relative die of a negligently undiagnosed disease is not enough.",
+    "source": "Paul v Royal Wolverhampton NHS Trust [2024] UKSC 1; Alcock v Chief Constable of South Yorkshire Police [1992] 1 AC 310",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "tort-003",
+    "module": "Tort law",
+    "topic": "Breach of duty",
+    "scenario": "Maya is having her third driving lesson. Although she is trying her best, she brakes too late at a junction and injures a cyclist. A competent qualified driver would have stopped in time, but many people on their third lesson would have made the same mistake.",
+    "question": "Did Maya breach her duty of care to the cyclist?",
+    "options": {
+      "A": {
+        "text": "Yes, because she is judged by the standard of a reasonably competent driver.",
+        "explanation": "Right. The standard is objective. It does not drop because a driver is still learning, and Maya fell below it."
+      },
+      "B": {
+        "text": "No, because she is judged by the standard of a reasonable learner with the same experience.",
+        "explanation": "Wrong. The law does not set a lower standard for learners. Other road users are entitled to the same level of care from every driver."
+      },
+      "C": {
+        "text": "No, because she was trying her best.",
+        "explanation": "Wrong. The test is what a reasonable driver would have done, not whether this driver tried hard."
+      },
+      "D": {
+        "text": "Yes, because a driver is liable for any injury they cause, however carefully they drive.",
+        "explanation": "Wrong. The result is right but the reason is not. Negligence depends on falling below the required standard, not only on causing injury."
+      },
+      "E": {
+        "text": "Yes, because she is judged by the standard of an expert driver, such as a driving instructor.",
+        "explanation": "Wrong. The result is right but the standard is not. The law expects reasonable competence, not special expertise."
+      }
+    },
+    "correctOption": "A",
+    "closestWrongOption": "B",
+    "decidingFactor": "The words \"a competent qualified driver would have stopped in time\". That is the standard Maya must meet, even on her third lesson.",
+    "rule": "The standard of care is objective. A learner driver must meet the standard of a reasonably competent driver.",
+    "source": "Nettleship v Weston [1971] 2 QB 691",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "tort-004",
+    "module": "Tort law",
+    "topic": "Breach of duty",
+    "scenario": "A surgeon recommends a throat operation to Rhys, who has told her that he sings for a living. The operation carries a 1% risk of permanent damage to the voice. She does not mention the risk to Rhys. A responsible body of surgeons would also have said nothing. The operation is carried out skilfully, but the risk happens.",
+    "question": "Did the surgeon breach her duty by not telling Rhys about the risk?",
+    "options": {
+      "A": {
+        "text": "No, because a responsible body of surgeons would also have said nothing.",
+        "explanation": "Wrong. That test is used for diagnosis and treatment. Whether a patient should be told about a risk does not depend only on what other doctors would do."
+      },
+      "B": {
+        "text": "No, because a risk of 1% is too small to matter.",
+        "explanation": "Wrong. Percentages do not decide the question alone. What the risk would mean to this patient matters too."
+      },
+      "C": {
+        "text": "Yes, because a reasonable person in his position would probably think it significant.",
+        "explanation": "Right. That makes the risk material. A doctor must take reasonable care to make sure the patient knows about material risks."
+      },
+      "D": {
+        "text": "Yes, because a surgeon must tell a patient about every possible risk, however small or unlikely.",
+        "explanation": "Wrong. The result is right but the reason is not. The duty covers material risks, not every possible one."
+      },
+      "E": {
+        "text": "Yes, because the operation damaged his voice.",
+        "explanation": "Wrong. The result is right but the reason is not. A bad outcome does not prove a breach, and the operation itself was carried out skilfully."
+      }
+    },
+    "correctOption": "C",
+    "closestWrongOption": "A",
+    "decidingFactor": "The words \"he sings for a living\". They make the risk important to someone in Rhys's position, whatever other surgeons would have said.",
+    "rule": "A doctor must take reasonable care to make sure a patient knows about any material risks of a recommended treatment, and about reasonable alternatives. A risk is material if a reasonable person in the patient's position would be likely to attach significance to it, or the doctor should know that this patient would.",
+    "source": "Montgomery v Lanarkshire Health Board [2015] UKSC 11",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "tort-005",
+    "module": "Tort law",
+    "topic": "Causation and remoteness",
+    "scenario": "Ivan goes to a hospital's emergency department with severe stomach pain. A doctor there negligently sends him home without examining him. Ivan dies three hours later. The medical evidence is that he would almost certainly have died even if he had been examined and treated straight away.",
+    "question": "Is the hospital liable in negligence for Ivan's death?",
+    "options": {
+      "A": {
+        "text": "Yes, because he died of the condition the doctor failed to look for.",
+        "explanation": "Wrong. This shows a breach followed by a death, but not that the breach caused the death. He would almost certainly have died anyway."
+      },
+      "B": {
+        "text": "Yes, because the doctor's breach was serious.",
+        "explanation": "Wrong. However serious the breach is, the claimant must still prove that it caused the harm."
+      },
+      "C": {
+        "text": "No, because a hospital owes no duty to a patient until they are admitted to a ward.",
+        "explanation": "Wrong. The result is right but the reason is not. An emergency department can owe a duty to a person who comes to it for help."
+      },
+      "D": {
+        "text": "No, because failing to do something can never be a breach of duty.",
+        "explanation": "Wrong. The result is right but the reason is not. A doctor who has a duty to a patient can breach it by failing to examine them."
+      },
+      "E": {
+        "text": "No, because he would probably have died even if the doctor had taken proper care.",
+        "explanation": "Right. The breach made no difference to the outcome, so it was not a cause of his death."
+      }
+    },
+    "correctOption": "E",
+    "closestWrongOption": "A",
+    "decidingFactor": "The words \"would almost certainly have died even if\". They mean the claim fails on causation, although there was a breach.",
+    "rule": "The claimant must normally prove, on the balance of probabilities, that the harm would not have happened but for the defendant's breach.",
+    "source": "Barnett v Chelsea and Kensington Hospital Management Committee [1969] 1 QB 428",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "tort-006",
+    "module": "Tort law",
+    "topic": "Causation and remoteness",
+    "scenario": "A café worker negligently spills hot tea on Anneka's hand. Most people would have had only a minor burn. Anneka has a rare skin condition which nobody at the café knew about. Because of it, the burn leads to a serious illness and she loses the use of her hand.",
+    "question": "For which harm can Anneka recover damages from the café?",
+    "options": {
+      "A": {
+        "text": "The burn and the serious illness, because a burn was foreseeable and the café must take her as it finds her.",
+        "explanation": "Right. The type of injury was foreseeable. It does not matter that her condition made the result far worse than anyone could have expected."
+      },
+      "B": {
+        "text": "The burn only, because the serious illness was not foreseeable.",
+        "explanation": "Wrong. If some injury of that type is foreseeable, the defendant is also liable for worse harm which results from the claimant's own weakness."
+      },
+      "C": {
+        "text": "Neither, because her skin condition was the real cause.",
+        "explanation": "Wrong. The illness would not have happened without the burn. An existing weakness does not stop the negligence from being a cause."
+      },
+      "D": {
+        "text": "The burn and the serious illness, because a defendant pays for every direct result of negligence, foreseeable or not.",
+        "explanation": "Wrong. The result is right but the reason is not. The type of harm must be reasonably foreseeable."
+      },
+      "E": {
+        "text": "The burn only, unless she proves that the café knew about her condition.",
+        "explanation": "Wrong. The defendant does not need to know about the claimant's weakness."
+      }
+    },
+    "correctOption": "A",
+    "closestWrongOption": "B",
+    "decidingFactor": "The words \"the burn leads to\". The foreseeable injury itself led to the serious illness, so the café is liable for its full extent.",
+    "rule": "Harm is too remote if its type was not reasonably foreseeable. If the type of injury was foreseeable, the defendant takes the claimant as they find them and is liable for its full extent.",
+    "source": "Smith v Leech Brain & Co Ltd [1962] 2 QB 405; Overseas Tankship (UK) Ltd v Morts Dock and Engineering Co Ltd (The Wagon Mound) [1961] AC 388 (PC)",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "tort-007",
+    "module": "Tort law",
+    "topic": "Occupiers' liability",
+    "scenario": "A small hotel hires a specialist lift company to repair its lift. It first checks the company's qualifications and record, which are excellent. The repair is done badly, but the fault is hidden inside the machinery and only a lift engineer could have found it. The next day the lift drops and injures Yusuf, a guest. Yusuf sues the hotel under the Occupiers' Liability Act 1957.",
+    "question": "Did the hotel breach the common duty of care?",
+    "options": {
+      "A": {
+        "text": "Yes, because an occupier is responsible for any danger on its premises.",
+        "explanation": "Wrong. The duty is to take reasonable care, not to guarantee safety. The Act deals specifically with danger caused by a contractor's faulty work."
+      },
+      "B": {
+        "text": "Yes, because the hotel should have checked the lift machinery itself before letting guests use it.",
+        "explanation": "Wrong. An occupier need only take the steps it reasonably should. A small hotel could not be expected to find a fault that only a lift engineer could see."
+      },
+      "C": {
+        "text": "No, because hiring a contractor always passes the occupier's duty to the contractor.",
+        "explanation": "Wrong. The result is right but the reason is not. The occupier must act reasonably in using a contractor, choosing one and checking the work."
+      },
+      "D": {
+        "text": "No, because it chose the company with care and could not be expected to find the fault.",
+        "explanation": "Right. It was reasonable to use a specialist, the hotel checked that the company was competent, and it had no reasonable way to discover the bad work."
+      },
+      "E": {
+        "text": "No, because Yusuf accepted the risk by using the lift.",
+        "explanation": "Wrong. The result is right but the reason is not. Using a lift in the ordinary way does not mean willingly accepting the risk of a hidden fault."
+      }
+    },
+    "correctOption": "D",
+    "closestWrongOption": "A",
+    "decidingFactor": "The words \"only a lift engineer could have found it\". With the checks made beforehand, they show that the hotel did all it reasonably should.",
+    "rule": "An occupier is not normally liable to a visitor for a contractor's faulty construction, maintenance or repair work if it acted reasonably in using a contractor and took any reasonable steps to check that the contractor was competent and the work properly done.",
+    "source": "Occupiers' Liability Act 1957, s 2(2) and s 2(4)(b)",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "tort-008",
+    "module": "Tort law",
+    "topic": "Occupiers' liability",
+    "scenario": "Dev climbs a fence and crosses a factory yard at night as a short cut, without permission. He falls into a deep pit, breaking his leg and destroying his phone. The factory owner knew about the pit and knew that people often took this short cut. A court finds that the owner owed Dev a duty under the Occupiers' Liability Act 1984 and breached it.",
+    "question": "What can Dev recover under the 1984 Act?",
+    "options": {
+      "A": {
+        "text": "Damages for both his leg and his phone, because the same breach of duty caused both losses.",
+        "explanation": "Wrong. Causing both losses is not enough. The 1984 Act does not make an occupier liable for loss of or damage to property."
+      },
+      "B": {
+        "text": "Damages for his leg but not his phone, because the Act does not cover property.",
+        "explanation": "Right. The duty to people who are not visitors is about injury. The Act says a breach creates no liability for loss of or damage to property."
+      },
+      "C": {
+        "text": "Nothing, because he was a trespasser.",
+        "explanation": "Wrong. The 1984 Act can protect trespassers, if its conditions are met. Here the court found that a duty was owed."
+      },
+      "D": {
+        "text": "Nothing, unless he proves that the owner meant to injure him.",
+        "explanation": "Wrong. The duty is to take reasonable care. Dev does not have to prove any intention to injure him."
+      },
+      "E": {
+        "text": "Damages for his phone but not his leg, because he chose to climb the fence.",
+        "explanation": "Wrong. This reverses the position. Injury is covered and property is not. Choosing to climb a fence is not the same as willingly accepting the risk of the pit."
+      }
+    },
+    "correctOption": "B",
+    "closestWrongOption": "A",
+    "decidingFactor": "The words \"without permission\". They make Dev a trespasser, so the 1984 Act applies and its rule against property claims matters.",
+    "rule": "An occupier can owe a trespasser a duty to take reasonable care to prevent injury from a danger on the premises. Breach of that duty does not lead to liability for loss of or damage to property.",
+    "source": "Occupiers' Liability Act 1984, s 1(3), (4) and (8)",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "tort-009",
+    "module": "Tort law",
+    "topic": "Vicarious liability",
+    "scenario": "Kofi is employed by a delivery company to deliver parcels. While on his round, he sees Lewis, who owes him money from a private loan. Lewis has nothing to do with the company or its deliveries. Kofi stops the van, crosses the road and punches Lewis because of the unpaid loan.",
+    "question": "Is the delivery company vicariously liable for the punch?",
+    "options": {
+      "A": {
+        "text": "Yes, because Kofi's job gave him the opportunity to do it.",
+        "explanation": "Wrong. Opportunity is not enough. The wrong must be closely connected with what the employee was authorised to do."
+      },
+      "B": {
+        "text": "Yes, because an employer is liable for anything an employee does during working hours.",
+        "explanation": "Wrong. Being at work at the time does not decide the question. There must be a close connection with the employee's authorised work."
+      },
+      "C": {
+        "text": "No, because the punch was not closely connected with his work.",
+        "explanation": "Right. Kofi was authorised to deliver parcels. Punching someone over a personal debt was solely for his own purposes."
+      },
+      "D": {
+        "text": "No, because an employer cannot be vicariously liable for a deliberate wrong.",
+        "explanation": "Wrong. The result is right but the reason is not. An employer can be liable for a deliberate wrong if it is closely enough connected with the work."
+      },
+      "E": {
+        "text": "No, because vicarious liability applies only if the employer was also at fault.",
+        "explanation": "Wrong. The result is right but the reason is not. Vicarious liability does not depend on the employer being at fault."
+      }
+    },
+    "correctOption": "C",
+    "closestWrongOption": "A",
+    "decidingFactor": "The words \"a private loan\". The punch was about Kofi's own affairs and had nothing to do with delivering parcels.",
+    "rule": "There must be a relationship of employment, or one akin to it. The wrong must also be so closely connected with what the person was authorised to do that it can fairly and properly be regarded as done in the course of that employment.",
+    "source": "Trustees of the Barry Congregation of Jehovah's Witnesses v BXB [2023] UKSC 15; WM Morrison Supermarkets plc v Various Claimants [2020] UKSC 12",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "tort-010",
+    "module": "Tort law",
+    "topic": "Defences",
+    "scenario": "Nadia, an adult, is a passenger in Greg's car on a public road. She chooses not to wear her seat belt. Greg drives carelessly and crashes, and the crash is entirely his fault. Nadia suffers head injuries, which a seat belt would have prevented.",
+    "question": "How will Nadia's decision not to wear a seat belt affect her claim against Greg?",
+    "options": {
+      "A": {
+        "text": "It will have no effect, because the crash itself was entirely Greg's fault and not hers.",
+        "explanation": "Wrong. The question is whether her own fault contributed to her injuries, not whether it contributed to the crash."
+      },
+      "B": {
+        "text": "Her claim will fail, because she willingly accepted the risk of injury.",
+        "explanation": "Wrong. By statute, a passenger's acceptance of the risk of a driver's negligence does not remove liability which must be covered by compulsory motor insurance."
+      },
+      "C": {
+        "text": "Her claim will fail, because contributory negligence is a complete defence.",
+        "explanation": "Wrong. Contributory negligence reduces damages. By statute, it does not defeat the claim."
+      },
+      "D": {
+        "text": "Her damages will be halved, because two people were at fault.",
+        "explanation": "Wrong. There is no automatic equal split. The court makes the reduction it thinks just and equitable, looking at her share of responsibility for the damage."
+      },
+      "E": {
+        "text": "Her damages will be reduced, because her own fault contributed to her injuries.",
+        "explanation": "Right. The Court of Appeal's guideline is a reduction of 25% where a seat belt would have prevented the injuries altogether."
+      }
+    },
+    "correctOption": "E",
+    "closestWrongOption": "A",
+    "decidingFactor": "The words \"which a seat belt would have prevented\". Nadia did not cause the crash, but her own choice contributed to her injuries.",
+    "rule": "Where a claimant's own fault is partly responsible for their damage, the court reduces the damages to the extent it thinks just and equitable. It is enough that the fault contributed to the injury, even if it did not contribute to the accident.",
+    "source": "Law Reform (Contributory Negligence) Act 1945, s 1(1); Froom v Butcher [1976] QB 286; Road Traffic Act 1988, s 149(3)",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  }
+]
