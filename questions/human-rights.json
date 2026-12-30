@@ -1,0 +1,372 @@
+[
+  {
+    "id": "human-rights-001",
+    "module": "Human rights law",
+    "topic": "Human Rights Act 1998",
+    "scenario": "A private company runs a prison under a contract with the government. It also has a separate head office, where it manages its general business.\n\nA supplier had an ordinary contract to provide furniture for the head office. After the supplier criticised the company in a newspaper, the company ended the contract, as its terms allowed. The supplier says that this breached its right to freedom of expression.",
+    "question": "Was the company bound by section 6 of the Human Rights Act 1998 when it ended the furniture contract?",
+    "options": {
+      "A": {
+        "text": "Yes, because running a prison is a function of a public nature.",
+        "explanation": "Wrong. This would be right if the complaint had been about how it treated a prisoner. A body with some public functions is not bound by section 6 when the act in question is private."
+      },
+      "B": {
+        "text": "Yes, because the company is paid with public money.",
+        "explanation": "Wrong. Public funding can be relevant to whether a function is public, but it does not make every act of the company a public one."
+      },
+      "C": {
+        "text": "No, because a private company cannot be a public authority.",
+        "explanation": "Wrong. The result is right but the reason is not. A private company can be a public authority when it carries out functions of a public nature."
+      },
+      "D": {
+        "text": "No, because ending the furniture contract was a private act.",
+        "explanation": "Right. The company has some public functions, but managing an ordinary contract for its head office was not a public act."
+      },
+      "E": {
+        "text": "No, because only individuals have a right to freedom of expression.",
+        "explanation": "Wrong. The result is right but the reason is not. Companies can also rely on this right."
+      }
+    },
+    "correctOption": "D",
+    "closestWrongOption": "A",
+    "decidingFactor": "The words \"an ordinary contract to provide furniture\". The act complained of was a private one, whatever else the company does.",
+    "rule": "A person with some functions of a public nature is a public authority under section 6(3)(b), but not in relation to a particular act if the nature of that act is private.",
+    "source": "Human Rights Act 1998, s 6(1), (3)(b) and (5); YL v Birmingham City Council [2007] UKHL 27",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "human-rights-002",
+    "module": "Human rights law",
+    "topic": "Human Rights Act 1998",
+    "scenario": "A prison introduced a policy of reading all letters that prisoners receive from their families. A charity that campaigns for prisoners' rights believes that the policy breaches Article 8.\n\nSix weeks later, the charity applied for judicial review in its own name. Its only ground was that the prison had acted unlawfully under section 6 of the Human Rights Act 1998. Several prisoners support the charity, but none of them is a party to the claim.",
+    "question": "Can the charity bring this claim?",
+    "options": {
+      "A": {
+        "text": "No, because the charity is not a victim of the policy.",
+        "explanation": "Right. The Act allows only a victim to bring this kind of claim. The policy affects the prisoners and their families, not the charity."
+      },
+      "B": {
+        "text": "No, because the charity must first complain to the European Court of Human Rights.",
+        "explanation": "Wrong. The result is right but the reason is not. The purpose of the Act is to let victims rely on their rights in domestic courts."
+      },
+      "C": {
+        "text": "Yes, because it brought the claim within one year.",
+        "explanation": "Wrong. The time limit is a separate requirement. The charity must also be a victim."
+      },
+      "D": {
+        "text": "Yes, because the charity has a sufficient interest in the policy.",
+        "explanation": "Wrong. This might be right for a judicial review on ordinary grounds, such as irrationality. A claim under the Act must be brought by a victim."
+      },
+      "E": {
+        "text": "Yes, because several prisoners support its claim.",
+        "explanation": "Wrong. Their support does not make the charity a victim. One of the affected prisoners could bring the claim."
+      }
+    },
+    "correctOption": "A",
+    "closestWrongOption": "D",
+    "decidingFactor": "The words \"in its own name\". The charity was not directly affected by the policy, so it cannot rely on the Act itself.",
+    "rule": "A person can bring a claim that a public authority breached section 6 only if they are, or would be, a victim of the unlawful act. This also applies in judicial review. The claim must normally be brought within one year, or within any stricter time limit for the procedure used.",
+    "source": "Human Rights Act 1998, s 7(1), (3), (5) and (7)",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "human-rights-003",
+    "module": "Human rights law",
+    "topic": "Human Rights Act 1998",
+    "scenario": "In a dispute about housing, a county court judge decides that a section of an Act of Parliament is incompatible with a Convention right.\n\nThe judge has considered whether the section could be interpreted in a way that would be compatible. She has concluded that this is not possible, because it would go against a fundamental feature of the Act.",
+    "question": "What should the judge do about the section?",
+    "options": {
+      "A": {
+        "text": "Refuse to apply the section, because it breaches a Convention right.",
+        "explanation": "Wrong. The Human Rights Act does not allow courts to set aside an Act of Parliament."
+      },
+      "B": {
+        "text": "Make a declaration that the section is incompatible with the Convention.",
+        "explanation": "Wrong. This might be right in the High Court or the Court of Appeal. The county court does not have the power to make a declaration of incompatibility."
+      },
+      "C": {
+        "text": "Apply the section as it stands, despite the incompatibility.",
+        "explanation": "Right. The section remains valid and in force. If a compatible interpretation is not possible, the court must give effect to it."
+      },
+      "D": {
+        "text": "Add words to the section so that it becomes compatible.",
+        "explanation": "Wrong. A court can sometimes read words into an Act, but not where this would go against a fundamental feature of it."
+      },
+      "E": {
+        "text": "Delay the case until Parliament has changed the section.",
+        "explanation": "Wrong. The court must decide the case under the law as it stands. Parliament is not required to change it."
+      }
+    },
+    "correctOption": "C",
+    "closestWrongOption": "B",
+    "decidingFactor": "The words \"a county court judge\". Only certain higher courts can make a declaration of incompatibility.",
+    "rule": "Legislation must be read compatibly with Convention rights so far as possible, but not in a way that goes against a fundamental feature of it. If this is not possible, certain higher courts can make a declaration of incompatibility. The legislation stays valid and in force.",
+    "source": "Human Rights Act 1998, ss 3 and 4; Ghaidan v Godin-Mendoza [2004] UKHL 30",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "human-rights-004",
+    "module": "Human rights law",
+    "topic": "Article 3",
+    "scenario": "Police officers arrested a man who admitted that he had hidden a bomb at a railway station. He refused to say where it was.\n\nWith very little time left, an officer told him that his fingers would be broken one by one unless he answered. The man believed this. A court later finds that the threat caused him intense mental suffering. Nobody touched him. He revealed the location, and hundreds of lives were saved.",
+    "question": "Did the threat breach Article 3 of the European Convention on Human Rights?",
+    "options": {
+      "A": {
+        "text": "Yes, because the officers could have used a less serious threat.",
+        "explanation": "Wrong. The result is right but the reason is not. This is a question about proportionality, which does not apply to Article 3."
+      },
+      "B": {
+        "text": "No, because the officers did not touch the man.",
+        "explanation": "Wrong. Causing intense mental suffering can be inhuman treatment, even without physical contact."
+      },
+      "C": {
+        "text": "No, because it was a proportionate way of saving hundreds of lives.",
+        "explanation": "Wrong. This kind of argument can justify interfering with a qualified right, such as Article 8. Article 3 is absolute, so it cannot be balanced against other interests."
+      },
+      "D": {
+        "text": "Yes, because any threat made by a police officer breaches Article 3.",
+        "explanation": "Wrong. The result is right but the reason is not. The treatment must reach a minimum level of severity. This threat did."
+      },
+      "E": {
+        "text": "Yes, because inhuman treatment cannot be justified for any reason.",
+        "explanation": "Right. The threat was serious enough to be inhuman treatment. The aim of saving lives makes no difference."
+      }
+    },
+    "correctOption": "E",
+    "closestWrongOption": "C",
+    "decidingFactor": "The words \"intense mental suffering\". They show that the threat was serious enough for Article 3, and no aim can then justify it.",
+    "rule": "Article 3 is an absolute right. Treatment that reaches the minimum level of severity is a breach, whatever the victim has done and however important the aim. A threat of serious violence can be enough.",
+    "source": "Human Rights Act 1998, Sch 1, Art 3; Gäfgen v Germany (2011) 52 EHRR 1",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "human-rights-005",
+    "module": "Human rights law",
+    "topic": "Article 6",
+    "scenario": "A minister decided to allow a new road, and the owner of a farm on the route will lose some of his land. The minister's own department had published a policy that supports new roads.\n\nThe minister held a fair inquiry, and the facts are agreed. The owner can ask the High Court to review whether the decision was lawful and fair, but that court cannot decide for itself whether the road is a good idea.",
+    "question": "Does this process comply with the owner's right to an independent and impartial tribunal under Article 6?",
+    "options": {
+      "A": {
+        "text": "Yes, because ministers are accountable to Parliament for their decisions.",
+        "explanation": "Wrong. The result is right but the reason is not. Accountability to Parliament is not the same as access to an independent and impartial tribunal."
+      },
+      "B": {
+        "text": "Yes, because the review by the High Court is sufficient for this kind of decision.",
+        "explanation": "Right. The decision was about policy and the facts were agreed. An independent court can check that it was lawful and fair."
+      },
+      "C": {
+        "text": "Yes, because Article 6 applies only to criminal trials.",
+        "explanation": "Wrong. The result is right but the reason is not. Article 6 also covers decisions about civil rights, including a person's rights over land."
+      },
+      "D": {
+        "text": "No, because the High Court cannot decide whether the road is a good idea.",
+        "explanation": "Wrong. A review of lawfulness and fairness can be enough where the decision is about policy and there is no dispute about the facts."
+      },
+      "E": {
+        "text": "No, because the minister was not independent of the policy.",
+        "explanation": "Wrong. This is true of the minister, but it is not the end of the question. The process is looked at as a whole, including the review by the High Court."
+      }
+    },
+    "correctOption": "B",
+    "closestWrongOption": "E",
+    "decidingFactor": "The words \"the facts are agreed\". Only policy was left to decide, so a review by the High Court is enough.",
+    "rule": "Article 6 does not require every decision-maker to be independent. It is enough if the decision can be reviewed by an independent court with sufficient power for the kind of decision in question. For decisions about policy, judicial review is normally sufficient.",
+    "source": "Human Rights Act 1998, Sch 1, Art 6(1); R (Alconbury Developments Ltd) v Secretary of State for the Environment, Transport and the Regions [2001] UKHL 23",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "human-rights-006",
+    "module": "Human rights law",
+    "topic": "Article 8",
+    "scenario": "A city council uses cameras and software that can recognise people by the way they walk. The system follows individual people through the city centre and stores their movements for a year. The aim is to reduce theft from shops, and thefts have fallen.\n\nThe council has general powers to use cameras. It has no published rules about who can be followed, or when. Its staff decide this for themselves.",
+    "question": "Does the use of this system breach Article 8?",
+    "options": {
+      "A": {
+        "text": "No, because it has a legitimate aim and has reduced theft.",
+        "explanation": "Wrong. A legitimate aim is necessary, but it is not enough. The interference must first be in accordance with the law, and clear rules are missing here."
+      },
+      "B": {
+        "text": "No, because people have no private life in a public place.",
+        "explanation": "Wrong. Recording and storing a person's movements can interfere with their private life, even in public."
+      },
+      "C": {
+        "text": "Yes, because the council did not obtain the consent of the people it followed.",
+        "explanation": "Wrong. The result is right but the reason is not. An interference can be justified without consent if it meets the conditions in Article 8(2)."
+      },
+      "D": {
+        "text": "Yes, because no clear rules limit how staff use the system.",
+        "explanation": "Right. The staff have too much discretion about who is followed and when. The interference is therefore not in accordance with the law."
+      },
+      "E": {
+        "text": "Yes, because public authorities may not store information about people.",
+        "explanation": "Wrong. The result is right but the reason is not. Storing information can be justified if there are proper safeguards and it is proportionate."
+      }
+    },
+    "correctOption": "D",
+    "closestWrongOption": "A",
+    "decidingFactor": "The words \"Its staff decide this for themselves\". Without clear limits on their discretion, the interference is not in accordance with the law.",
+    "rule": "An interference with Article 8 must be in accordance with the law, pursue a legitimate aim and be proportionate. To be in accordance with the law, it must have a legal basis that is accessible and foreseeable, and that limits discretion enough to protect people from arbitrary decisions.",
+    "source": "Human Rights Act 1998, Sch 1, Art 8(2); R (Bridges) v Chief Constable of South Wales Police [2020] EWCA Civ 1058",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "human-rights-007",
+    "module": "Human rights law",
+    "topic": "Article 9",
+    "scenario": "A nurse on the surgical ward of a public hospital wears a loose bracelet as a sign of her faith. The hospital does not allow staff on that ward to wear anything on their wrists, because of evidence that it spreads infection to patients.\n\nThe hospital offered to let her wear the same symbol as a badge on her uniform, or to move to a different ward. She refused both offers and was not allowed to continue on the ward.",
+    "question": "Has the hospital breached the nurse's rights under Article 9?",
+    "options": {
+      "A": {
+        "text": "No, because the rule is a proportionate way of protecting patients.",
+        "explanation": "Right. The rule interferes with how she shows her faith. It is based on evidence about health, applies only where needed, and she was offered reasonable alternatives."
+      },
+      "B": {
+        "text": "Yes, because an employer may not restrict religious symbols.",
+        "explanation": "Wrong. An employer can restrict them if there is a good enough reason and the restriction is proportionate."
+      },
+      "C": {
+        "text": "No, because she is free to look for a job at a different hospital.",
+        "explanation": "Wrong. The result is right but the reason is not. The chance to change jobs is only one factor in deciding whether the rule is proportionate."
+      },
+      "D": {
+        "text": "Yes, because wearing the bracelet is a way of expressing her faith.",
+        "explanation": "Wrong. This shows that Article 9 applies, but not that it was breached. The right to show a religious belief can be limited where this is justified."
+      },
+      "E": {
+        "text": "No, because her religion does not require her to wear the bracelet.",
+        "explanation": "Wrong. The result is right but the reason is not. Article 9 can protect a practice that is closely linked to a belief, even if the religion does not require it."
+      }
+    },
+    "correctOption": "A",
+    "closestWrongOption": "D",
+    "decidingFactor": "The words \"evidence that it spreads infection\". Protecting health is a legitimate aim, and the evidence and alternatives make the rule proportionate.",
+    "rule": "Freedom to hold a religious belief is absolute, but freedom to manifest it is qualified. A restriction must be prescribed by law, pursue a legitimate aim such as protecting health or the rights of others, and be proportionate.",
+    "source": "Human Rights Act 1998, Sch 1, Art 9; Eweida and Others v United Kingdom (2013) 57 EHRR 8",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "human-rights-008",
+    "module": "Human rights law",
+    "topic": "Article 10",
+    "scenario": "A council hires out its town hall to anyone who pays the fee. It accepted a booking for a lawful public talk arguing that the state pension should be abolished.\n\nAfter hundreds of residents complained that the talk was deeply offensive to older people, the council cancelled the booking. The police had told the council that they did not expect any disorder. The council's only reason was to prevent offence.",
+    "question": "Did the cancellation breach the speaker's rights under Article 10?",
+    "options": {
+      "A": {
+        "text": "No, because the speaker could have given the talk in a different place.",
+        "explanation": "Wrong. Other venues can be relevant to proportionality, but the council still needed a good reason to cancel this talk because of its content."
+      },
+      "B": {
+        "text": "No, because the council was protecting residents from serious offence.",
+        "explanation": "Wrong. Article 10(2) allows limits to protect the rights of others, but there is no general right not to be offended by lawful political speech."
+      },
+      "C": {
+        "text": "Yes, because offence is not enough to justify stopping a lawful talk.",
+        "explanation": "Right. Article 10 also protects ideas that offend, shock or disturb. The talk was political and lawful, and no disorder was expected."
+      },
+      "D": {
+        "text": "Yes, because political speech cannot be restricted.",
+        "explanation": "Wrong. The result is right but the reason is not. Political speech has strong protection, but it can be restricted, for example to prevent disorder."
+      },
+      "E": {
+        "text": "No, because the council can choose who uses its own building.",
+        "explanation": "Wrong. A council is a public authority, so it must respect Convention rights in deciding who can use its hall."
+      }
+    },
+    "correctOption": "C",
+    "closestWrongOption": "B",
+    "decidingFactor": "The words \"The council's only reason was to prevent offence\". No disorder was expected, so there was no strong reason for stopping the talk.",
+    "rule": "Article 10 protects information and ideas that offend, shock or disturb, as well as those that are welcomed. A restriction must be prescribed by law, pursue a legitimate aim and be necessary in a democratic society. Political speech has particularly strong protection.",
+    "source": "Human Rights Act 1998, s 6 and Sch 1, Art 10; Handyside v United Kingdom (1976) 1 EHRR 737",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "human-rights-009",
+    "module": "Human rights law",
+    "topic": "Article 11",
+    "scenario": "During a large and mostly peaceful march, a few people broke some shop windows. Using a statutory power, the authorities then banned all marches in the city for six months, to prevent disorder.\n\nThe police had advised that limits on the route and size of marches would be enough to prevent further trouble. A group that had never caused any disorder was refused permission to hold a small march.",
+    "question": "Did the ban breach the group's rights under Article 11?",
+    "options": {
+      "A": {
+        "text": "Yes, because peaceful marches may not be restricted.",
+        "explanation": "Wrong. The result is right but the reason is not. Article 11 is a qualified right, so even peaceful marches can be restricted where this is justified."
+      },
+      "B": {
+        "text": "No, because the earlier march had not been peaceful.",
+        "explanation": "Wrong. The violence of a few people does not remove protection from others who intend to protest peacefully."
+      },
+      "C": {
+        "text": "No, because preventing disorder is a legitimate aim.",
+        "explanation": "Wrong. This is only the first step. The ban must also be proportionate, so it matters that less severe limits would have been enough."
+      },
+      "D": {
+        "text": "No, because Parliament had given the authorities the power to act.",
+        "explanation": "Wrong. A legal basis is necessary, but it is not enough. The way in which the power is used must also be proportionate."
+      },
+      "E": {
+        "text": "Yes, because less severe limits would have prevented disorder.",
+        "explanation": "Right. The ban covered all marches for six months, although limits on their route and size would have been enough. It was not proportionate."
+      }
+    },
+    "correctOption": "E",
+    "closestWrongOption": "C",
+    "decidingFactor": "The words \"would be enough to prevent further trouble\". A less intrusive measure was available, so the complete ban went too far.",
+    "rule": "A restriction on a qualified right must have a sufficiently important aim and a rational connection to it. It must go no further than necessary, so it matters whether a less intrusive measure could have been used, and it must strike a fair balance between the right and the aim.",
+    "source": "Human Rights Act 1998, Sch 1, Art 11; Bank Mellat v HM Treasury (No 2) [2013] UKSC 39",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "human-rights-010",
+    "module": "Human rights law",
+    "topic": "Article 14",
+    "scenario": "A government scheme pays a weekly allowance to parents who stay at home to care for a baby. The allowance is paid only to parents who are married. It was introduced to support family life.\n\nArticle 8 does not require the government to pay any allowance like this. An unmarried father, who cares for his baby at home, was refused. The government has not given any reason for treating unmarried parents differently.",
+    "question": "Can the father rely on Article 14?",
+    "options": {
+      "A": {
+        "text": "No, because the government can choose how to spend public money.",
+        "explanation": "Wrong. The courts give the government some freedom in this area, but a difference in treatment still needs a justification. None was given."
+      },
+      "B": {
+        "text": "Yes, because the allowance falls within the ambit of Article 8.",
+        "explanation": "Right. The allowance is a way of supporting family life. Once the government chooses to provide it, it must not discriminate without justification."
+      },
+      "C": {
+        "text": "Yes, because Article 14 prohibits all discrimination by the state.",
+        "explanation": "Wrong. The result is right but the reason is not. Article 14 applies only to the enjoyment of the other Convention rights."
+      },
+      "D": {
+        "text": "No, because Article 14 does not mention married or unmarried people.",
+        "explanation": "Wrong. The list in Article 14 ends with \"other status\", which can include being unmarried."
+      },
+      "E": {
+        "text": "No, because Article 8 does not require the government to pay the allowance.",
+        "explanation": "Wrong. This would matter if he relied on Article 8 alone. Article 14 does not require a breach of a different article, only that the facts fall within its ambit."
+      }
+    },
+    "correctOption": "B",
+    "closestWrongOption": "E",
+    "decidingFactor": "The words \"introduced to support family life\". They link the allowance to Article 8, which is enough for Article 14 to apply.",
+    "rule": "Article 14 prohibits discrimination in the enjoyment of the other Convention rights. The facts must fall within the ambit of a different right, but that right need not have been breached. Different treatment based on a status is a breach unless it is justified.",
+    "source": "Human Rights Act 1998, Sch 1, Arts 8 and 14; R (SC) v Secretary of State for Work and Pensions [2021] UKSC 26; Re McLaughlin's Application for Judicial Review [2018] UKSC 48",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  }
+]

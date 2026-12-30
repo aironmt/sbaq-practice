@@ -1,0 +1,372 @@
+[
+  {
+    "id": "land-001",
+    "module": "Land law",
+    "topic": "Fixtures and chattels",
+    "scenario": "The seller of a country house removed two things after exchanging contracts with a buyer. The first was a heavy stone lion, which stood on the lawn under its own weight. The seller had often moved it to different parts of the garden to enjoy it from different rooms.\n\nThe second was a set of oak bookcases, which had been built into the walls of the library. Removing them badly damaged the walls. The contract did not mention the lion or the bookcases.",
+    "question": "Which of these things was the seller entitled to remove?",
+    "options": {
+      "A": {
+        "text": "Neither, because both of them improved the house and its garden.",
+        "explanation": "Wrong. This might be right if the lion had been part of a permanent design for the garden. The seller moved it around to enjoy it as an object in its own right."
+      },
+      "B": {
+        "text": "The lion only, because it was never made part of the land.",
+        "explanation": "Right. It rested on its own weight and was there to be enjoyed as an object. The bookcases were built in, so they passed to the buyer with the house."
+      },
+      "C": {
+        "text": "The bookcases only, because the lion was too heavy to be a chattel.",
+        "explanation": "Wrong. Weight does not decide the question. A heavy object that is not fixed to the land can still be a chattel."
+      },
+      "D": {
+        "text": "Both, because the contract did not say that they were included.",
+        "explanation": "Wrong. Fixtures pass to the buyer automatically unless the contract says otherwise."
+      },
+      "E": {
+        "text": "Both, because they belonged to the seller when the contracts were exchanged.",
+        "explanation": "Wrong. A seller who has agreed to sell the land cannot then remove things that have become part of it."
+      }
+    },
+    "correctOption": "B",
+    "closestWrongOption": "A",
+    "decidingFactor": "The words \"often moved it\". They show that the lion was not meant to be a permanent improvement to the land.",
+    "rule": "Whether an object has become part of the land depends on how firmly it is attached and, above all, why it was put there. An object that rests on its own weight is normally a chattel, unless it was meant to improve the land permanently.",
+    "source": "Holland v Hodgson (1872) LR 7 CP 328; Elitestone Ltd v Morris [1997] 1 WLR 687; Berkley v Poulett [1977] 1 EGLR 86",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "land-002",
+    "module": "Land law",
+    "topic": "Contracts for land",
+    "scenario": "The owner of a field agreed to sell it to a farmer for £90,000. As part of the same deal, they agreed that the owner would first demolish an old barn on the field.\n\nThey wrote and signed a single document that described the field and stated the price. They did not include the agreement about the barn, because they both trusted each other to remember it. The farmer paid a deposit of £9,000. The owner has now changed her mind about the sale.",
+    "question": "Is there a valid contract for the sale of the field?",
+    "options": {
+      "A": {
+        "text": "Yes, because the missing term can be proved by other evidence.",
+        "explanation": "Wrong. Statute requires the terms themselves to be in the document, or in another document that it refers to."
+      },
+      "B": {
+        "text": "Yes, because the farmer had already paid a deposit under the agreement.",
+        "explanation": "Wrong. Paying a deposit does not make up for a failure to meet the statutory requirements for the contract."
+      },
+      "C": {
+        "text": "No, because a contract for the sale of land must be made by deed.",
+        "explanation": "Wrong. The result is right but the reason is not. A deed is needed to transfer the land, but the contract only needs signed writing."
+      },
+      "D": {
+        "text": "No, because the document left out something that they had agreed.",
+        "explanation": "Right. All the terms that they expressly agreed had to be in the document. The agreement about the barn was missing."
+      },
+      "E": {
+        "text": "Yes, because the sale was set out in writing and both of them signed it.",
+        "explanation": "Wrong. This would be right if the document had included everything they agreed. Writing and signatures are necessary, but they are not enough by themselves."
+      }
+    },
+    "correctOption": "D",
+    "closestWrongOption": "E",
+    "decidingFactor": "The words \"As part of the same deal\". The work on the barn was a term of the sale, so leaving it out makes the contract invalid.",
+    "rule": "A contract for the sale of land must be in writing, must include all the terms that the parties have expressly agreed, and must be signed by or for each of them. The terms can be in one document, in each of two exchanged documents, or in another document that is referred to.",
+    "source": "Law of Property (Miscellaneous Provisions) Act 1989, s 2(1) to (3)",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "land-003",
+    "module": "Land law",
+    "topic": "Registered land",
+    "scenario": "A man was the only registered owner of a house. His sister had paid 40% of the price and had a beneficial interest in the house, which was her home. Nothing about her interest was entered on the register.\n\nThe man sold the house while his sister was abroad for two weeks for work. Her clothes and furniture were still in her room. The buyer saw them, but did not contact her or ask about her rights. He paid the whole price to the man and has been registered as the owner.",
+    "question": "Is the buyer bound by the sister's beneficial interest?",
+    "options": {
+      "A": {
+        "text": "No, because her interest was not protected by an entry on the register.",
+        "explanation": "Wrong. An entry is not always needed. The interest of a person in actual occupation can override the sale without one."
+      },
+      "B": {
+        "text": "No, because she was not in the house when the sale took place.",
+        "explanation": "Wrong. This might be right if she had moved out. A short absence does not end actual occupation where her home and belongings are still there."
+      },
+      "C": {
+        "text": "Yes, because she was still in actual occupation of the house.",
+        "explanation": "Right. Her occupation was obvious, and she was never asked about her rights. The price was paid to only one trustee, so her interest was not overreached."
+      },
+      "D": {
+        "text": "Yes, because a buyer is bound by every interest that they could have discovered.",
+        "explanation": "Wrong. The result is right but the reason is not. The question for registered land is whether she had an overriding interest, not whether the buyer had notice."
+      },
+      "E": {
+        "text": "No, because the buyer paid the full price for the house.",
+        "explanation": "Wrong. Paying for the house does not free him from an overriding interest."
+      }
+    },
+    "correctOption": "C",
+    "closestWrongOption": "B",
+    "decidingFactor": "The words \"abroad for two weeks\". A temporary absence, with her belongings still in place, does not end actual occupation.",
+    "rule": "A person who buys registered land for value takes it subject to overriding interests. These include a property interest of a person in actual occupation, unless that person failed to disclose it when asked, or their occupation was not obvious on a reasonably careful inspection and the buyer did not know about the interest.",
+    "source": "Land Registration Act 2002, s 29 and Sch 3, para 2; Williams & Glyn's Bank Ltd v Boland [1981] AC 487; Link Lending Ltd v Bustard [2010] EWCA Civ 424",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "land-004",
+    "module": "Land law",
+    "topic": "Registered land",
+    "scenario": "Two sisters were the registered owners of a house. Their father had paid half of the price, so they held the house on trust for him and themselves. He lived there, and this was obvious to anyone who visited.\n\nWithout telling him, the sisters mortgaged the house to a bank. The bank knew that he lived there but did not ask about his rights. It paid the loan to both sisters, who have not repaid it. The bank wants to sell the house.",
+    "question": "Is the bank bound by the father's beneficial interest?",
+    "options": {
+      "A": {
+        "text": "No, because the bank paid the loan to two trustees.",
+        "explanation": "Right. The payment to two trustees overreached his interest. It now attaches to the money and not to the house, so there is nothing left for his occupation to protect."
+      },
+      "B": {
+        "text": "Yes, because the bank knew that he lived in the house.",
+        "explanation": "Wrong. Overreaching works whether or not the lender knows about the beneficiary's interest."
+      },
+      "C": {
+        "text": "Yes, because he was in actual occupation of the house.",
+        "explanation": "Wrong. This would be right if there had been only one registered owner. Here, his interest in the house was overreached, so it could not override the mortgage."
+      },
+      "D": {
+        "text": "No, because his interest was not entered on the register.",
+        "explanation": "Wrong. The result is right but the reason is not. Without overreaching, his actual occupation could have protected his interest without any entry."
+      },
+      "E": {
+        "text": "Yes, because the sisters did not obtain his consent.",
+        "explanation": "Wrong. He may have a claim against his daughters, but the lack of his consent does not prevent the mortgage from overreaching his interest."
+      }
+    },
+    "correctOption": "A",
+    "closestWrongOption": "C",
+    "decidingFactor": "The words \"paid the loan to both sisters\". Payment to at least two trustees is what overreaches a beneficial interest.",
+    "rule": "A buyer or lender who pays the money to at least two trustees, or to a trust corporation, takes the land free of the beneficial interests under the trust. Those interests move to the money. This is so even if a beneficiary is in actual occupation.",
+    "source": "Law of Property Act 1925, ss 2(1)(ii) and 27; City of London Building Society v Flegg [1988] AC 54; compare Williams & Glyn's Bank Ltd v Boland [1981] AC 487",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "land-005",
+    "module": "Land law",
+    "topic": "Co-ownership",
+    "scenario": "Three friends, Priya, Sam and Tom, bought a house together. They held both the legal title and the beneficial interest as joint tenants.\n\nLast year, Priya sold her beneficial share to an investor. The others knew about the sale, but did nothing to change their own arrangement. Last month, Sam died. His will left all his property to his son.",
+    "question": "Who now holds the beneficial interest in the house?",
+    "options": {
+      "A": {
+        "text": "Tom holds all of it.",
+        "explanation": "Wrong. Priya's share was no longer part of the joint tenancy after she sold it, so it did not pass to Tom."
+      },
+      "B": {
+        "text": "The investor and Tom hold half each.",
+        "explanation": "Wrong. The investor bought only a one-third share. Sam's death did not increase it."
+      },
+      "C": {
+        "text": "Tom and Sam's son hold half each.",
+        "explanation": "Wrong. This ignores the investor's share. A joint tenant also cannot sever by will."
+      },
+      "D": {
+        "text": "The investor, Tom and Sam's son hold one-third each.",
+        "explanation": "Wrong. This would be right if Sam had also severed his share before he died. The sale by Priya severed only her own share."
+      },
+      "E": {
+        "text": "The investor holds one-third and Tom holds two-thirds.",
+        "explanation": "Right. The sale severed Priya's share. Tom and Sam were still joint tenants of the rest, so Sam's interest passed to Tom when he died."
+      }
+    },
+    "correctOption": "E",
+    "closestWrongOption": "D",
+    "decidingFactor": "The words \"did nothing to change their own arrangement\". Tom and Sam were still joint tenants of two-thirds, so Tom took it all by survivorship.",
+    "rule": "A joint tenant who sells their beneficial share severs it, and the buyer holds it as a tenant in common. The remaining owners are still joint tenants of the rest between themselves. When a joint tenant dies, survivorship applies before their will, so a will cannot sever.",
+    "source": "Williams v Hensman (1861) 1 J & H 546; Law of Property Act 1925, s 36(2)",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "land-006",
+    "module": "Land law",
+    "topic": "Co-ownership",
+    "scenario": "An unmarried couple chose a house together. It was registered in the man's name only. Before the purchase, he told his partner that the house would belong to both of them equally, and that her name had been left out only to keep the mortgage application simple.\n\nRelying on this, she paid half of every mortgage payment for eight years and paid for a new roof. They have now separated. He says that the house is his alone.",
+    "question": "Which of the following best describes the woman's interest in the house?",
+    "options": {
+      "A": {
+        "text": "A share under a resulting trust, limited to the money she paid.",
+        "explanation": "Wrong. This might have been the starting point for a purchase as an investment. For a family home, the court looks for the shared intention of the couple, and here it was clearly expressed."
+      },
+      "B": {
+        "text": "A half share under a constructive trust, based on their agreement.",
+        "explanation": "Right. They agreed that she would have an equal share, and she relied on this to her detriment. The court gives effect to what they agreed."
+      },
+      "C": {
+        "text": "None, because only a registered owner can have an interest in the house.",
+        "explanation": "Wrong. The register shows who holds the legal title. Another person can still have a beneficial interest under a trust."
+      },
+      "D": {
+        "text": "A half share of the legal title, because they chose the house together.",
+        "explanation": "Wrong. The legal title is in his name only. Her interest can only be a beneficial one."
+      },
+      "E": {
+        "text": "No share of the house, but a right to have her payments returned.",
+        "explanation": "Wrong. Her payments were made in reliance on an agreed share of the house. They were not a loan."
+      }
+    },
+    "correctOption": "B",
+    "closestWrongOption": "A",
+    "decidingFactor": "The words \"would belong to both of them equally\". This was an express shared intention, so her share does not depend on adding up her payments.",
+    "rule": "Where a family home is in one name, the other person can have a beneficial share under a constructive trust if both intended this and that person relied on it to their detriment. If they agreed the size of the shares, the court gives effect to that. If not, it decides what is fair, looking at everything they did about the property.",
+    "source": "Jones v Kernott [2011] UKSC 53; Grant v Edwards [1986] Ch 638; Lloyds Bank plc v Rosset [1991] 1 AC 107",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "land-007",
+    "module": "Land law",
+    "topic": "Leases",
+    "scenario": "The owner of a studio flat allowed a student to live there for 12 months in return for £800 each month. The document they signed was called a \"Licence Agreement\" and described the payments as a \"licence fee\".\n\nThe owner kept a key so that he could carry out repairs or enter in an emergency. He did not provide cleaning or any other services, and he had no right to put anyone else in the flat.",
+    "question": "What is the nature of the right that the student has to occupy the flat?",
+    "options": {
+      "A": {
+        "text": "A lease, because anyone who pays to live in a flat is a tenant.",
+        "explanation": "Wrong. The result is right but the reason is not. A person who pays but does not have exclusive possession, such as a lodger, is not a tenant."
+      },
+      "B": {
+        "text": "A licence, because the document that they signed says so.",
+        "explanation": "Wrong. The court looks at the rights that the agreement really gives and not at the name that is put on it."
+      },
+      "C": {
+        "text": "A licence, because the payments were a fee and not rent.",
+        "explanation": "Wrong. A regular payment for the right to occupy is rent, whatever the document calls it."
+      },
+      "D": {
+        "text": "A lease, because the student had exclusive possession for a fixed term at a rent.",
+        "explanation": "Right. The student could keep others out of the flat, for 12 months, in return for a monthly payment."
+      },
+      "E": {
+        "text": "A licence, because the owner kept a key and could enter the flat.",
+        "explanation": "Wrong. This would be right if he had needed the key to provide services such as regular cleaning. Keeping a key for repairs and emergencies does not take away exclusive possession."
+      }
+    },
+    "correctOption": "D",
+    "closestWrongOption": "E",
+    "decidingFactor": "The words \"did not provide cleaning or any other services\". The key was not kept to provide services, so the student was not a lodger.",
+    "rule": "An agreement that gives exclusive possession for a term at a rent normally creates a lease, whatever the parties call it. An occupier is a lodger if the owner provides services that require unrestricted access to the premises.",
+    "source": "Street v Mountford [1985] AC 809; Aslan v Murphy [1990] 1 WLR 766",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "land-008",
+    "module": "Land law",
+    "topic": "Leases",
+    "scenario": "In 2019, a company took a lease of an office for ten years. The lease said that the tenant could not assign it without the landlord's written consent.\n\nIn 2024, the company assigned the lease to a design business. The landlord had given its written consent and did not ask the company for any guarantee. The design business has now stopped paying rent, and it has very little money.",
+    "question": "Can the landlord recover the unpaid rent from the company?",
+    "options": {
+      "A": {
+        "text": "No, because the company was released when it assigned the lease.",
+        "explanation": "Right. For a lease of this date, a tenant who lawfully assigns the whole of the property is automatically released from its covenants in the lease."
+      },
+      "B": {
+        "text": "Yes, because the company promised to pay rent for the full ten years.",
+        "explanation": "Wrong. This would normally be right for a lease granted before 1996. For a newer lease, statute releases the tenant on a lawful assignment."
+      },
+      "C": {
+        "text": "Yes, because the design business cannot afford to pay.",
+        "explanation": "Wrong. The new tenant's lack of money does not make a former tenant liable. The landlord could have asked for a guarantee when it gave its consent."
+      },
+      "D": {
+        "text": "No, because the landlord agreed to give up its rights when it consented.",
+        "explanation": "Wrong. The result is right but the reason is not. Consent to an assignment is not an agreement to give up rights. The release happens automatically under statute."
+      },
+      "E": {
+        "text": "No, because rent can only be claimed from the person who is using the property.",
+        "explanation": "Wrong. The result is right but the reason is not. A former tenant can be liable, for example if it gave a guarantee or assigned without consent."
+      }
+    },
+    "correctOption": "A",
+    "closestWrongOption": "B",
+    "decidingFactor": "The words \"did not ask the company for any guarantee\". A guarantee could have kept the company liable for the new tenant.",
+    "rule": "For most leases granted since 1 January 1996, a tenant who assigns the whole property is released from the tenant covenants. This does not apply to an assignment in breach of covenant. The landlord may be able to require the outgoing tenant to guarantee the new tenant under an authorised guarantee agreement.",
+    "source": "Landlord and Tenant (Covenants) Act 1995, ss 5, 11 and 16",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "land-009",
+    "module": "Land law",
+    "topic": "Easements",
+    "scenario": "For 25 years, the owner of a cottage walked across a neighbour's field to reach a river. He did this openly, several times a week. Every January, he asked the neighbour whether he could carry on for another year, and the neighbour always said that he could. Nothing was put in writing.\n\nThe neighbour has now sold the field. The new owner has locked the gate and refuses to let him cross.",
+    "question": "Does the cottage owner have a right of way over the field?",
+    "options": {
+      "A": {
+        "text": "No, because an easement can only be created by a deed.",
+        "explanation": "Wrong. The result is right but the reason is not. Easements can also arise in other ways, including through long use."
+      },
+      "B": {
+        "text": "Yes, because the neighbour never objected to his use of the path.",
+        "explanation": "Wrong. The neighbour did more than fail to object. She gave him permission every year."
+      },
+      "C": {
+        "text": "Yes, because he used the path openly for more than 20 years.",
+        "explanation": "Wrong. This might be right if he had never asked for permission. Long use only creates an easement if it is as of right, and use with permission is not."
+      },
+      "D": {
+        "text": "No, because the new owner of the field did not agree to it.",
+        "explanation": "Wrong. The result is right but the reason is not. If an easement had already arisen, a new owner could be bound without agreeing to it."
+      },
+      "E": {
+        "text": "No, because he used the path with permission each year.",
+        "explanation": "Right. He crossed the field because the neighbour allowed it, not as if he had a right to do so."
+      }
+    },
+    "correctOption": "E",
+    "closestWrongOption": "C",
+    "decidingFactor": "The words \"asked the neighbour whether he could carry on\". Asking for permission each year shows that he was not using the path as of right.",
+    "rule": "An easement can arise through at least 20 years of use as of right. This means use without force, without secrecy and without permission. Permission that is renewed during the period prevents the use from being as of right.",
+    "source": "Prescription Act 1832, s 2; Gardner v Hodgson's Kingston Brewery Co Ltd [1903] AC 229",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  },
+  {
+    "id": "land-010",
+    "module": "Land law",
+    "topic": "Freehold covenants",
+    "scenario": "The owner of a large garden sold part of it as a building plot and kept the rest, with her own house. The buyer covenanted, for the benefit of the land that she kept, to use the plot only for one private home and to keep the boundary fence in good repair. Both covenants were noted on the register.\n\nThe buyer built a home and later sold it to a baker. The baker has opened a café there and has let the fence fall down.",
+    "question": "Which of the covenants can the original owner enforce against the baker?",
+    "options": {
+      "A": {
+        "text": "The covenant about the fence only, because a café does not harm her land.",
+        "explanation": "Wrong. The covenant about use protects the land that she kept. The covenant about the fence is the one that cannot be enforced."
+      },
+      "B": {
+        "text": "Neither, because the baker did not make the promises himself.",
+        "explanation": "Wrong. The burden of a restrictive covenant can bind a later owner in equity."
+      },
+      "C": {
+        "text": "The covenant about use only, because the other one is positive.",
+        "explanation": "Right. A restrictive covenant that is noted on the register can bind a later owner. The burden of a covenant that requires action or spending does not pass with freehold land."
+      },
+      "D": {
+        "text": "Both, because both of them were noted on the register.",
+        "explanation": "Wrong. This would be right if both had been restrictive. Registration protects a covenant that is able to bind a new owner, but it does not make a positive covenant bind one."
+      },
+      "E": {
+        "text": "Both, because both of them benefit the land that she kept.",
+        "explanation": "Wrong. Benefit to her land is necessary, but it is not enough. The burden must also be able to pass to the new owner."
+      }
+    },
+    "correctOption": "C",
+    "closestWrongOption": "D",
+    "decidingFactor": "The words \"to keep the boundary fence in good repair\". This requires action and spending, so it is a positive covenant and its burden does not pass.",
+    "rule": "The burden of a positive covenant does not pass to later owners of freehold land. The burden of a restrictive covenant can pass in equity if it was meant to run with the land, it benefits land kept by the person it was made with, and it is protected by a notice on the register.",
+    "source": "Tulk v Moxhay (1848) 2 Ph 774; Rhone v Stephens [1994] 2 AC 310; Land Registration Act 2002, s 29",
+    "status": "draft",
+    "checkedBy": null,
+    "lastChecked": null
+  }
+]
