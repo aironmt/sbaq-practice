@@ -44,7 +44,7 @@
     "question": "Is there a contract for the sale of the piano?",
     "options": {
       "A": {
-        "text": "No, because Tom's Tuesday email was a counter-offer which ended Priya's offer.",
+        "text": "No, because Tom's Tuesday email was a counter-offer which ended Priya's original offer to sell the piano.",
         "explanation": "Wrong. A counter-offer would have ended the offer, but Tom proposed no new terms. He only asked a question."
       },
       "B": {
@@ -118,7 +118,7 @@
     "question": "Can Leila enforce Owen's promise as a contract?",
     "options": {
       "A": {
-        "text": "Yes, because Owen's promise simply fixed the price for work already done.",
+        "text": "Yes, because Owen's later promise simply fixed a fair price for work which had already been done.",
         "explanation": "Wrong. A later promise can sometimes fix the price of earlier work, but only if the work was done at the promisor's request and payment was understood to be due. Owen never asked."
       },
       "B": {
@@ -171,7 +171,7 @@
         "explanation": "Wrong. The result is right but the reason is not. Parties can agree to reduce a debt without a court, for example by deed or in return for fresh consideration."
       },
       "E": {
-        "text": "Yes, because paying part of a debt when it is due is not consideration for giving up the rest.",
+        "text": "Yes, because part payment of a debt on the due date is not good consideration.",
         "explanation": "Right. Hamid only did part of what he already had to do, so he gave nothing in return for Grace's promise."
       }
     },
@@ -204,7 +204,7 @@
         "explanation": "Wrong. The repair limits the loss but does not undo the breach. Damages are still available for loss caused by the four days."
       },
       "D": {
-        "text": "It can claim damages only, because the breach did not deprive it of substantially the whole benefit of the contract.",
+        "text": "It can claim damages only, because the effect of the breach was not serious enough.",
         "explanation": "Right. The term is best seen as innominate, so the effect of the breach matters. Four days out of two years is not serious enough to end the contract."
       },
       "E": {
@@ -233,7 +233,7 @@
         "explanation": "Right. The Act bars a business from excluding liability for injury caused by negligence. For other loss, the clause must satisfy the reasonableness test."
       },
       "B": {
-        "text": "It can rely on it for both the injury and the camera, but only if the clause is reasonable.",
+        "text": "It can rely on it for both the injury and the camera, but only if a court finds that the clause is reasonable.",
         "explanation": "Wrong. This is correct for the camera only. Reasonableness cannot save a clause excluding liability for injury caused by negligence."
       },
       "C": {
@@ -282,7 +282,7 @@
         "explanation": "Wrong. A person who relied on a false statement does not generally lose their claim just because they could have discovered the truth."
       },
       "E": {
-        "text": "Yes, even if Marcus proves he had reasonable grounds and believed the statement.",
+        "text": "Yes, even if Marcus proves he had reasonable grounds to believe the statement and that he did believe it.",
         "explanation": "Wrong. Proving both of those things is a defence to this statutory claim."
       }
     },
@@ -303,7 +303,7 @@
     "question": "Can the bakery recover its lost profit from the courier?",
     "options": {
       "A": {
-        "text": "Yes, because the late delivery caused the loss.",
+        "text": "Yes, because the late delivery was a breach of contract which directly caused the loss of profit.",
         "explanation": "Wrong. Causation is necessary but not enough. The loss must also not be too remote."
       },
       "B": {
@@ -311,7 +311,7 @@
         "explanation": "Wrong. The courier had no general duty to ask. What matters is what both sides could reasonably have contemplated when they made the contract."
       },
       "C": {
-        "text": "No, because lost profit can never be recovered for breach of contract.",
+        "text": "No, because lost profit can never be recovered as damages for breach of contract.",
         "explanation": "Wrong. The result is right but the reason is not. Lost profit can be recovered if it was caused by the breach and is not too remote."
       },
       "D": {
@@ -319,7 +319,7 @@
         "explanation": "Wrong. Damages are available for any breach that causes recoverable loss. Seriousness affects the right to end the contract."
       },
       "E": {
-        "text": "No, because the loss did not arise naturally from the breach and the courier did not know the special facts.",
+        "text": "No, because the loss was unusual and the courier did not know the special facts.",
         "explanation": "Right. Late delivery of a part would not ordinarily close a bakery, and the courier did not know about the only oven. The loss is too remote."
       }
     },
